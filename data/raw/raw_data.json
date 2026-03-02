@@ -1,0 +1,366 @@
+[
+    {
+        "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MjUyNjM2ODY2NzIzODQifQ",
+        "authorName": "Vinit Chauhan",
+        "authorEmail": "vinit.chauhan@apexon.com",
+        "authorJobTitle": "Senior Partner - Customer Success",
+        "createdAt": "2026-02-13T20:20:18.825Z",
+        "bodyText": "In the world of LLMs requiring racks and racks of GPUs - here's one - stripped at its most bare necessities - a Tiny Language Model that demonstrates everything that an LLM potentially does but at massive scale and efficiency. \nIf you ever thought of how does an LLM functions, download/read/execute this - microgpt · GitHub : The most atomic way to train and inference a GPT in pure, dependency-free Python.\nIf you are wondering - this is just 243 lines of pure python bliss. ",
+        "links": [
+            "[microgpt](https://gist.github.com/karpathy/8627fe009c40f57531cb18360106ce95)"
+        ],
+        "reactions": {
+            "total": 4,
+            "like": 4
+        },
+        "replies": [],
+        "replyCount": 0,
+        "depth": 0
+    },
+    {
+        "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3Mjg4OTg2Njc2Njc0NTYifQ",
+        "authorName": "Ranjan Prajapati",
+        "authorEmail": "ranjan.prajapati@apexon.com",
+        "authorJobTitle": "Program Manager",
+        "createdAt": "2026-02-16T08:31:20.636Z",
+        "bodyText": "All Things AI | #ImpactMonday\nMultikore.ai – Real-Time Enterprise AI Intelligence\n\n\nFor Multikore.ai, we built a real-time, multi-tenant AI intelligence platform that lets enterprises ask questions in natural language and get secure, context-aware answers instantly.\n\n\nUsing a Graph + Vector powered RAG architecture, the system connects live enterprise data (Healthcare, Sales, Enterprise systems) with AWS services like Athena, Glue, and Neptune.\n\n\nUser queries are converted into embeddings, matched using semantic + relationship-aware retrieval, and enriched responses are generated using AWS Bedrock (Claude Sonnet/Haiku) — all in real time.\n\n\n🔹 Multi-tenant & multi-project isolation\n🔹 Role-based access control\n🔹 Enterprise-scale, governance-ready design\n\n\nImpact: Faster decisions, richer insights, and secure AI at scale.\n\n\n👏 Team behind the build:\nRanjan Prajapati | Wasimkhan Pathan | Kirankumar Zinzuvadia | Sam Hussain Hajanajumudeen | Pragnesh Prajapati\n#AllThingsAI #ImpactMonday #EnterpriseAI #RAG #GraphRAG #AWSBedrock #GenAI",
+        "links": [],
+        "reactions": {
+            "total": 21,
+            "like": 18,
+            "thank": 3
+        },
+        "replies": [
+            {
+                "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MzE5Nzg4NTAxMDczOTIifQ",
+                "authorName": "Rajashree Ramapure",
+                "authorEmail": "rajashree.ramapure@apexon.com",
+                "authorJobTitle": "Senior Manager - Solutions Marketing",
+                "createdAt": "2026-02-18T11:31:13.564Z",
+                "bodyText": "Ranjan Prajapati and team Awesome work! We should publish this on Apexon website.",
+                "links": [],
+                "reactions": {}
+            },
+            {
+                "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MzIwMDQ4MzE1MTg3MjAifQ",
+                "authorName": "Ranjan Prajapati",
+                "authorEmail": "ranjan.prajapati@apexon.com",
+                "authorJobTitle": "Program Manager",
+                "createdAt": "2026-02-18T11:57:02.129Z",
+                "bodyText": "Hi Rajashree Ramapure  Thank you. We are currently in the development phase. Once the entire solution is completed, I will share the details for publishing on the website.\nHope this makes sense.",
+                "links": [],
+                "reactions": {
+                    "total": 1,
+                    "like": 1
+                }
+            }
+        ],
+        "replyCount": 2,
+        "depth": 1
+    },
+    {
+        "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3Mjk2MDIxMzA0MzYwOTYifQ",
+        "authorName": "Anthony Hayward",
+        "authorEmail": "anthony.hayward@apexon.com",
+        "authorJobTitle": "Lead Engineer",
+        "createdAt": "2026-02-16T20:10:10.182Z",
+        "bodyText": "Fellow AI Innovators,\nWe are pleased to bring you the February 15th edition of the Analytical Mind newsletter. \n~ The Apexon AI Team\nThe Analytical Mind - February 15th Edition.pdf",
+        "links": [
+            "[The Analytical Mind - February 15th Edition.pdf](https://isplahd.sharepoint.com/:b:/s/Knowledge360/IQDq1FE8fTjBR50CftcjRqZlAfmk5jhdCNAiODrILJPVwT4?e=r3cRL0)"
+        ],
+        "reactions": {
+            "total": 2,
+            "like": 2
+        },
+        "replies": [],
+        "replyCount": 0,
+        "depth": 0
+    },
+    {
+        "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3Mjk2MDQ5Njk3MjU5NTIifQ",
+        "authorName": "Anthony Hayward",
+        "authorEmail": "anthony.hayward@apexon.com",
+        "authorJobTitle": "Lead Engineer",
+        "createdAt": "2026-02-16T20:12:59.458Z",
+        "bodyText": "Came across some interesting insights in a recent AI article and thought they were worth sharing.\nThe \"Vibe Coding\" Era: Developers are moving from writing code to simply describing outcomes in plain English and walking away while the AI builds the finished product.\nThe 2-Year Rule: If you haven't used a paid model in the last 6 months, you are essentially evaluating a \"flip phone\" while the rest of the world has moved to smartphones.\nDon't ignore the exponential: AI progress isn't linear; it's doubling in capability every 7 months.\nThe \"Vibe\" is the Work: The most valuable skill in 2026 isn't coding—it's having the \"taste\" and \"judgment\" to direct AI agents.\nEarly Access = Leverage: Being in the top 1% of users who actually play with these tools for an hour a day will put you years ahead of the curve.",
+        "links": [],
+        "reactions": {
+            "total": 9,
+            "like": 9
+        },
+        "replies": [],
+        "replyCount": 0,
+        "depth": 0
+    },
+    {
+        "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MjM0NTA1OTcyNDQ5MjgifQ",
+        "authorName": "Gautam Gairola",
+        "authorEmail": "gautam.gairola@apexon.com",
+        "authorJobTitle": "Senior Analyst",
+        "createdAt": "2026-02-12T14:19:10.931Z",
+        "bodyText": "🔥 🟢 RAPID FIRE MOMENT #FiresideChat\n\n\n⚡ Rapid Fire Reflections\n\nOne word. Big meaning.\n\n\nOur leaders describe skilling at Apexon as:\nEmpowerment says Raj\nEnablement-says Prasad\nSuper amplification-says Balaji\n\nWhat’s your one word?\n#FutureReady #LearningCulture #TheApexonPromise #ApexonAI",
+        "links": [],
+        "reactions": {
+            "total": 4,
+            "like": 4
+        },
+        "replies": [],
+        "replyCount": 0,
+        "depth": 0
+    },
+    {
+        "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MjM0Njk3ODg0Mzg1MjgifQ",
+        "authorName": "Gautam Gairola",
+        "authorEmail": "gautam.gairola@apexon.com",
+        "authorJobTitle": "Senior Analyst",
+        "createdAt": "2026-02-12T14:38:14.964Z",
+        "bodyText": "✨ Fireside Chat Wrap-Up #TheApexonPromise\n\n\nToday’s message was simple:\n\n\"Look forward, prepare yourself, be flexible and proactive with your skilling. That is the way to advance your career\"\n\n\nThank you to our panelists and everyone who joined the session.\n\nIf today’s conversation sparked something in you, take the next step and curate your learning journeys on Udemy here:\n🔗 https://apexon.udemy.com/\n\nKeep learning. Keep growing. 🚀\n\n\n#TheApexonPromise #FiresideChat #AIAtApexon #LearningCulture #CareerGrowth",
+        "links": [],
+        "reactions": {
+            "total": 1,
+            "like": 1
+        },
+        "replies": [],
+        "replyCount": 0,
+        "depth": 0
+    },
+    {
+        "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MjMzNTkyMDk1NzAzMDQifQ",
+        "authorName": "David Caleb",
+        "authorEmail": "david.caleb@apexon.com",
+        "authorJobTitle": "Assistant Manager",
+        "createdAt": "2026-02-12T12:48:23.086Z",
+        "bodyText": "Apexon is proud to be a sponsor of Microsoft FabCon 2026. At the conference, we’ll be sharing how enterprises are moving from just-in-case data architecture to just-in-time context engineering on Microsoft Fabric—enabling real-time intelligence and production-ready AI.\nApexon is recognized as a Microsoft Fabric Real-Time Intelligence Featured Partner, one of only 40 partners globally with proven, production-grade capabilities.\nSee you in Atlanta, March 16–20.\nhttps://www.apexon.com/apexon-at-microsoft-fabric-community-conference-2026/\n#FabCon2026 #MicrosoftFabric #RealTimeIntelligence #AgenticAI #DataEngineering ",
+        "links": [],
+        "reactions": {
+            "total": 1,
+            "like": 1
+        },
+        "replies": [],
+        "replyCount": 0,
+        "depth": 0
+    },
+    {
+        "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MjQ2MTkzNzEwNjk0NDAifQ",
+        "authorName": "William List",
+        "authorEmail": "william.list@apexon.com",
+        "authorJobTitle": "Architect - Data Solutions",
+        "createdAt": "2026-02-13T09:40:14.879Z",
+        "bodyText": "Hacking Moltbook: AI Social Network Reveals 1.5M API Keys | Wiz Blog\nFollowing the newsletter post a couple of weeks ago, I went to have a look at Moltbook. A core lesson in why humans who know what they are doing need to be involved in AI projects (at least at the moment whilst AI can't be trusted to get things absolutely right).\n\nSeparately, Moltbook is a great chance to expose security holes in social engineering and prompt engineering of LLMs. \nYour Moltbook agent is being targeted right now",
+        "links": [
+            "[Hacking Moltbook: AI Social Network Reveals 1.5M API Keys | Wiz Blog](https://www.wiz.io/blog/exposed-moltbook-database-reveals-millions-of-api-keys)",
+            "[https://diamantai.substack.com/p/your-moltbook-agent-is-being-targeted](https://diamantai.substack.com/p/your-moltbook-agent-is-being-targeted)"
+        ],
+        "reactions": {
+            "total": 1,
+            "like": 1
+        },
+        "replies": [],
+        "replyCount": 0,
+        "depth": 0
+    },
+    {
+        "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MjM0Mjg0MTQyOTE5NjgifQ",
+        "authorName": "Gautam Gairola",
+        "authorEmail": "gautam.gairola@apexon.com",
+        "authorJobTitle": "Senior Analyst",
+        "createdAt": "2026-02-12T13:57:07.080Z",
+        "bodyText": "🔵 ROUND 1 UPDATE – WHY SKILLING MATTERS\n\n\n💡 Round 1 Insight Drop\n\n\n\"Every Major shift creates anxiety before creating an opportunity\"-Raj\n\nThe panel is diving into how learning agility directly impacts delivery quality, client trust, and growth in an AI-first world.\nMore powerful insights coming up. 👇\n\n\nRajasekhar Akiri spoke about the importance of continuous learning as a mindset and a long-term commitment. Balaji Venkatachari shared his deep and passionate perspective on the power of community-driven learning. Prasad Valavade highlighted how, in the GenAI era, hyper-personalization is reshaping learning experiences to be more tailored and impactful.\n\nMore powerful insights coming up. 👇\n#ApexonPromise #SkillingForGrowth #FutureReadyCareers #LifeAtApexon #LearningCulture #GrowWithApexon",
+        "links": [],
+        "reactions": {
+            "total": 3,
+            "like": 3
+        },
+        "replies": [],
+        "replyCount": 0,
+        "depth": 0
+    },
+    {
+        "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MjM0Mzg2Mjk4Mzg4NDgifQ",
+        "authorName": "David Caleb",
+        "authorEmail": "david.caleb@apexon.com",
+        "authorJobTitle": "Assistant Manager",
+        "createdAt": "2026-02-12T14:07:16.862Z",
+        "bodyText": "🟢 ROUND 2 UPDATE – HOW APEXON ENABLES IT\n\"Career Progression is taking a new turn and role boundaries are blurring\", says Balaji Venkatachari while advising managers how to help their teams to upskill. It is critical to upskill!\n\"Lead by example, irrespective of your role\", says Prasad Valavade while continuing the conversation. \nJoin here for more insights-Apexon Promise: Fireside Chat | Skilling: Your Launchpad for Growth | 12 February 2026 | Meeting-Join | Microsoft Teams\n#FutureReady #LearningCulture #TheApexonPromise #ApexonAI",
+        "links": [],
+        "reactions": {
+            "total": 1,
+            "like": 1
+        },
+        "replies": [],
+        "replyCount": 0,
+        "depth": 0
+    },
+    {
+        "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MjM0NDIwNzk5NDg4MDAifQ",
+        "authorName": "David Caleb",
+        "authorEmail": "david.caleb@apexon.com",
+        "authorJobTitle": "Assistant Manager",
+        "createdAt": "2026-02-12T14:10:42.965Z",
+        "bodyText": "\"Skilling is not only about training and certifications, but it is also about practice, practice, practice\", says Prasad Valavade when talking about how we can add more value for our clients\nJoin here for more insights-Apexon Promise: Fireside Chat | Skilling: Your Launchpad for Growth | 12 February 2026 | Meeting-Join | Microsoft Teams\n#FutureReady #LearningCulture #TheApexonPromise #ApexonAI",
+        "links": [],
+        "reactions": {
+            "total": 2,
+            "like": 2
+        },
+        "replies": [],
+        "replyCount": 0,
+        "depth": 0
+    },
+    {
+        "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MjM0NDkwNjUzOTAwODAifQ",
+        "authorName": "David Caleb",
+        "authorEmail": "david.caleb@apexon.com",
+        "authorJobTitle": "Assistant Manager",
+        "createdAt": "2026-02-12T14:17:38.794Z",
+        "bodyText": "🟠 CLOSING INSIGHT UPDATE\n🔮 Looking Ahead\nThe big takeaway:\n\n\"As long as you have a good foundation set with continuous skilling, you will be set. Technology is always evolving, and you should too!\" - Prasad Valavade\n\"Applying your strengths from your area in other areas is the way forward.\" - Balaji Venkatachari\n\"It all depends on the mindset. If you push past your roadblocks, you will find great energy. Your intellectual capital will really push you forward.\" - Rajasekhar Akiri\nJoin here for more insights-Apexon Promise: Fireside Chat | Skilling: Your Launchpad for Growth | 12 February 2026 | Meeting-Join | Microsoft Teams\n#FutureOfWork #TheApexonPromise #AILeadership #CareerGrowth",
+        "links": [],
+        "reactions": {
+            "total": 2,
+            "like": 2
+        },
+        "replies": [],
+        "replyCount": 0,
+        "depth": 0
+    },
+    {
+        "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MjE5NDI5NjM4ODgxMjgifQ",
+        "authorName": "Gautam Gairola",
+        "authorEmail": "gautam.gairola@apexon.com",
+        "authorJobTitle": "Senior Analyst",
+        "createdAt": "2026-02-11T13:21:28.466Z",
+        "bodyText": "Fireside Chat | The Apexon Promise\n\n\nJoin us for a live virtual session with our leaders. It’s a great opportunity to hear from them and be part of the conversation.\n\n\n📅 12 February 2026\n⏰ 7:00 PM IST\n💻 Join via Microsoft Teams link or scan the code-Apexon Promise: Fireside Chat | Skilling: Your Launchpad for Growth | 12 February 2026 | Meeting-Join | Microsoft Teams\n\n\nSee you there!\n#ApexonPromise #SkillingForGrowth #FutureReadyCareers #LifeAtApexon #LearningCulture #GrowWithApexon",
+        "links": [],
+        "reactions": {
+            "total": 6,
+            "like": 6
+        },
+        "replies": [],
+        "replyCount": 0,
+        "depth": 0
+    },
+    {
+        "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MjMzMTkwODU0OTgzNjgifQ",
+        "authorName": "David Caleb",
+        "authorEmail": "david.caleb@apexon.com",
+        "authorJobTitle": "Assistant Manager",
+        "createdAt": "2026-02-12T12:08:31.515Z",
+        "bodyText": "AI is moving from experimentation to enterprise autonomy.\nMukund tells PCQuest why scaling AI requires more than new tools. It demands a fundamental rethink of data architecture, APIs, governance, and leadership accountability.\nEnterprises must shift from instruction-based systems to intent-driven operations, with real-time, context-aware data and embedded compliance at the core.\nAutonomy without governance creates risk. Governance without autonomy limits value. The future lies in engineering both.\nRead full story here: Apexon_PC Quest_Rewiring_Enterprise_Intelligence_for_the_Age_of_Autonomy_Mukund_Kalmanker.pdf\n#EnterpriseAI #AgenticAI #AIatScale #AITransformation #IntelligentEnterprise #AIGovernance #DataArchitecture #DigitalTransformation #AutonomousSystems #ResponsibleAI",
+        "links": [],
+        "reactions": {
+            "total": 4,
+            "like": 4
+        },
+        "replies": [],
+        "replyCount": 0,
+        "depth": 0
+    },
+    {
+        "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MjMzODgxNDAxMDE2MzIifQ",
+        "authorName": "Gautam Gairola",
+        "authorEmail": "gautam.gairola@apexon.com",
+        "authorJobTitle": "Senior Analyst",
+        "createdAt": "2026-02-12T13:17:07.871Z",
+        "bodyText": "⏳ 15 minutes to go! Fireside Chat on Skilling #TheApexonPromise\n\n\nWe’re getting ready for our Fireside Chat exploring how continuous learning powers future-ready careers in an AI-led world.\nJoin us as our leaders share insights on growth, client impact, and what truly differentiates talent today.\n\n\nApexon Promise: Fireside Chat | Skilling: Your Launchpad for Growth | 12 February 2026 | Meeting-Join | Microsoft Teams\n\n\nStay tuned. 🚀\n\n\n#ApexonPromise #SkillingForGrowth #FutureReadyCareers #LifeAtApexon #LearningCulture #GrowWithApexon",
+        "links": [],
+        "reactions": {
+            "total": 1,
+            "like": 1
+        },
+        "replies": [],
+        "replyCount": 0,
+        "depth": 0
+    },
+    {
+        "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MjM0MDUwNjgyNzE2MTYifQ",
+        "authorName": "Gautam Gairola",
+        "authorEmail": "gautam.gairola@apexon.com",
+        "authorJobTitle": "Senior Analyst",
+        "createdAt": "2026-02-12T13:33:56.227Z",
+        "bodyText": "🔴 We’re LIVE!\n\n\nThe Fireside Chat on Skilling as a Career Multiplier has officially begun.\n\n\nToday’s conversation:\n✨ Why continuous skilling matters\n✨ How Apexon enables future-ready talent\n✨ What will differentiate us in an AI-driven ecosystem\n\n\nLet’s go. 🚀\n\nJoin here-Apexon Promise: Fireside Chat | Skilling: Your Launchpad for Growth | 12 February 2026 | Meeting-Join | Microsoft Teams\n\n#ApexonPromise #SkillingForGrowth #FutureReadyCareers #LifeAtApexon #LearningCulture #GrowWithApexon",
+        "links": [],
+        "reactions": {
+            "total": 1,
+            "like": 1
+        },
+        "replies": [],
+        "replyCount": 0,
+        "depth": 0
+    },
+    {
+        "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MTMwODkyNjQ1NzQ0NjQifQ",
+        "authorName": "David Caleb",
+        "authorEmail": "david.caleb@apexon.com",
+        "authorJobTitle": "Assistant Manager",
+        "createdAt": "2026-02-05T10:46:06.964Z",
+        "bodyText": "“Claude’s impact will be incremental rather than disruptive in the near term…the role of IT service providers is evolving to complement AI-driven automation rather than being bypassed.”\nSpeaking with The Hindu Business Line, Prasad shares his view on where AI is already creating value, driving automation in well-defined, repeatable areas, while reinforcing that enterprise outcomes still depend on strong data foundations, system integration, and operating rigor. The near-term AI story, he notes, is one of augmentation, not disruption.\nRead more: https://www.thehindubusinessline.com/info-tech/global-ai-advances-trigger-massive-repricing-of-services-giants/article70592531.ece\n#Apexon #EnterpriseAI #DataAnalytics #ResponsibleAI #DigitalEngineering",
+        "links": [],
+        "reactions": {
+            "total": 10,
+            "like": 9,
+            "thank": 1
+        },
+        "replies": [],
+        "replyCount": 0,
+        "depth": 0
+    },
+    {
+        "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MTQyOTkxNDgwODMyMDAifQ",
+        "authorName": "Abhilash Jain",
+        "authorEmail": "abhilash.jain@apexon.com",
+        "authorJobTitle": "Lead Engineer",
+        "createdAt": "2026-02-06T06:48:01.812Z",
+        "bodyText": "RAG System can become a Trap (And Re-Embedding Isn't The Answer)\n\nBuilding a RAG system with millions of embeddings. Then a better model drops. Now what?\n\nRe-embedding your entire corpus costs thousands in compute, days of downtime, and locks you with the vendor. This isn't just expensive—it's a strategic bottleneck that prevents you from upgrading when AI moves fast.\n\nPossible Solutions \n1. Embedding-Converter Framework (ACL 2025)\nThink of it as a \"translator\" between embedding spaces. This solution is still in development and won't work in case embedding model is private.\n\n2. Matryoshka Embeddings\nEmbed once, extract any dimension you need (768D → 256D → 32D). Same model, flexible performance. 83% memory savings with 6x speed improvements when truncated.\n\n3. Build Migration Into Your Contract\nNegotiate with vendors for embedding export formats and API consistency guarantees upfront.\n\nWhat solution has worked best for you?\n\n\n",
+        "links": [],
+        "reactions": {
+            "total": 6,
+            "like": 6
+        },
+        "replies": [
+            {
+                "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MTY0OTA0MDM2NDMzOTIifQ",
+                "authorName": "Vinit Chauhan",
+                "authorEmail": "vinit.chauhan@apexon.com",
+                "authorJobTitle": "Senior Partner - Customer Success",
+                "createdAt": "2026-02-07T19:04:50.363Z",
+                "bodyText": "Isn't that primarily a fine tuning problem? In RAG, your embeddings shouldn't be affected by model charge. Or am I missing something? ",
+                "links": [],
+                "reactions": {}
+            }
+        ],
+        "replyCount": 1,
+        "depth": 1
+    },
+    {
+        "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MTg1ODc5MDI5MzUwNDAifQ",
+        "authorName": "Gautam Gairola",
+        "authorEmail": "gautam.gairola@apexon.com",
+        "authorJobTitle": "Senior Analyst",
+        "createdAt": "2026-02-09T05:48:31.915Z",
+        "bodyText": "Join the Fireside Chat to hear our leaders talk about skilling, career journeys, and how learning translates into real growth and opportunity at Apexon.\n\n\n🗓 12 February 2026 | 7:00 PM IST\n📍Meeting link- Apexon Promise: Fireside Chat | Skilling: Your Launchpad for Growth | 12 February 2026 | Meeting-Join | Microsoft Teams\n#ApexonPromise #SkillingForGrowth #FutureReadyCareers #LifeAtApexon #LearningCulture #GrowWithApexon",
+        "links": [],
+        "reactions": {
+            "total": 6,
+            "like": 6
+        },
+        "replies": [],
+        "replyCount": 0,
+        "depth": 0
+    },
+    {
+        "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MjA0MjMwMjQ3NTQ2ODgifQ",
+        "authorName": "David Caleb",
+        "authorEmail": "david.caleb@apexon.com",
+        "authorJobTitle": "Assistant Manager",
+        "createdAt": "2026-02-10T12:11:32.004Z",
+        "bodyText": "“AgentRise helps enterprises embed autonomous intelligence into day-to-day operations, delivering measurable efficiency gains and faster decision-making at scale.”\nIn an exclusive interaction, Bhavesh explains to Rajnessh De, Group Editor, CXO Media, what differentiates #AgentRise is its enterprise-ready design. The platform is built with strong guardrails for data governance, security, and responsible AI, enabling organizations to operationalize Agentic AI confidently in regulated and complex environments.\nRead full story here: https://cxomedia.in/2026/02/10/apexons-agentrise-enables-enterprises-to-move-from-isolated-ai-pilots-to-enterprise-scale-adoption-of-agentic-ai-bhavesh-mehta-chief-delivery-officer-apexon/\n#AgenticAI #EnterpriseAI #ResponsibleAI #AIAtScale #AgentRise",
+        "links": [],
+        "reactions": {
+            "total": 8,
+            "like": 8
+        },
+        "replies": [],
+        "replyCount": 0,
+        "depth": 0
+    }
+]

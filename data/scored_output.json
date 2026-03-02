@@ -1,0 +1,584 @@
+{
+  "stats": {
+    "total_posts": 20,
+    "passed_threshold": 1,
+    "filtered_out": 19,
+    "events_detected": 2,
+    "tool_reviews_detected": 0,
+    "success_stories_detected": 6,
+    "score_min": 8.75,
+    "score_max": 44.4,
+    "score_mean": 18.85,
+    "threshold": 30.0,
+    "factor_weights": {
+      "engagement": 0.3,
+      "relevance": 0.3,
+      "reusability": 0.2,
+      "novelty": 0.1,
+      "author_expertise": 0.1
+    }
+  },
+  "ranked_posts": [
+    {
+      "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3Mjg4OTg2Njc2Njc0NTYifQ",
+      "authorName": "Ranjan Prajapati",
+      "authorEmail": "ranjan.prajapati@apexon.com",
+      "authorJobTitle": "Program Manager",
+      "createdAt": "2026-02-16T08:31:20.636Z",
+      "bodyText": "All Things AI | #ImpactMonday\nMultikore.ai – Real-Time Enterprise AI Intelligence\n\n\nFor Multikore.ai, we built a real-time, multi-tenant AI intelligence platform that lets enterprises ask questions in natural language and get secure, context-aware answers instantly.\n\n\nUsing a Graph + Vector powered …",
+      "links": [],
+      "composite_score": 44.4,
+      "score_label": "📌 Relevant",
+      "passes_threshold": true,
+      "factor_scores": {
+        "engagement": 60.0,
+        "relevance": 48.0,
+        "reusability": 10.0,
+        "novelty": 20.0,
+        "author_expertise": 80.0
+      },
+      "weighted_contributions": {
+        "engagement": 18.0,
+        "relevance": 14.4,
+        "reusability": 2.0,
+        "novelty": 2.0,
+        "author_expertise": 8.0
+      },
+      "factor_breakdowns": {
+        "engagement": {
+          "total_reactions": 21,
+          "reply_count": 2,
+          "depth": 1,
+          "reaction_score": 100.0,
+          "reply_score": 20.0,
+          "depth_score": 20.0
+        },
+        "relevance": {
+          "matched_keywords": [
+            "genai",
+            "rag",
+            "embeddings",
+            "claude",
+            "aws bedrock",
+            "natural language"
+          ],
+          "total_unique_hits": 6,
+          "lead_boost": false
+        },
+        "reusability": {
+          "matched_keywords": [
+            "architecture"
+          ],
+          "total_unique_hits": 1,
+          "has_links": false,
+          "link_count": 0,
+          "link_bonus": 0.0
+        },
+        "novelty": {
+          "novelty_signals": [],
+          "signal_points": {}
+        },
+        "author_expertise": {
+          "job_title": "Program Manager",
+          "tier_detected": "senior",
+          "matched_signals": [
+            "manager",
+            "program manager"
+          ],
+          "note": "Seniority informs context only — substance scores decide ranking."
+        }
+      },
+      "is_event": false,
+      "is_tool_review": false,
+      "is_success_story": true,
+      "categories": {
+        "is_event": false,
+        "is_tool_review": false,
+        "is_success_story": true,
+        "event_signals": [],
+        "tool_review_signals": [],
+        "success_story_signals": [
+          "impact",
+          "faster",
+          "completed",
+          "project"
+        ]
+      }
+    },
+    {
+      "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MjA0MjMwMjQ3NTQ2ODgifQ",
+      "authorName": "David Caleb",
+      "authorEmail": "david.caleb@apexon.com",
+      "authorJobTitle": "Assistant Manager",
+      "createdAt": "2026-02-10T12:11:32.004Z",
+      "bodyText": "“AgentRise helps enterprises embed autonomous intelligence into day-to-day operations, delivering measurable efficiency gains and faster decision-making at scale.”\nIn an exclusive interaction, Bhavesh explains to Rajnessh De, Group Editor, CXO Media, what differentiates #AgentRise is its enterprise-…",
+      "links": [],
+      "composite_score": 28.6,
+      "score_label": "🔕 Below Threshold",
+      "passes_threshold": false,
+      "factor_scores": {
+        "engagement": 20.0,
+        "relevance": 42.0,
+        "reusability": 0.0,
+        "novelty": 20.0,
+        "author_expertise": 80.0
+      },
+      "weighted_contributions": {
+        "engagement": 6.0,
+        "relevance": 12.6,
+        "reusability": 0.0,
+        "novelty": 2.0,
+        "author_expertise": 8.0
+      },
+      "factor_breakdowns": {
+        "engagement": {
+          "total_reactions": 8,
+          "reply_count": 0,
+          "depth": 0,
+          "reaction_score": 40.0,
+          "reply_score": 0.0,
+          "depth_score": 0.0
+        },
+        "relevance": {
+          "matched_keywords": [
+            "agentic ai",
+            "agentic",
+            "efficiency",
+            "responsible ai"
+          ],
+          "total_unique_hits": 4,
+          "lead_boost": true
+        },
+        "reusability": {
+          "matched_keywords": [],
+          "total_unique_hits": 0,
+          "has_links": false,
+          "link_count": 0,
+          "link_bonus": 0.0
+        },
+        "novelty": {
+          "novelty_signals": [],
+          "signal_points": {}
+        },
+        "author_expertise": {
+          "job_title": "Assistant Manager",
+          "tier_detected": "senior",
+          "matched_signals": [
+            "manager"
+          ],
+          "note": "Seniority informs context only — substance scores decide ranking."
+        }
+      },
+      "is_event": false,
+      "is_tool_review": false,
+      "is_success_story": true,
+      "categories": {
+        "is_event": false,
+        "is_tool_review": false,
+        "is_success_story": true,
+        "event_signals": [],
+        "tool_review_signals": [],
+        "success_story_signals": [
+          "measurable",
+          "faster"
+        ]
+      }
+    },
+    {
+      "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MTQyOTkxNDgwODMyMDAifQ",
+      "authorName": "Abhilash Jain",
+      "authorEmail": "abhilash.jain@apexon.com",
+      "authorJobTitle": "Lead Engineer",
+      "createdAt": "2026-02-06T06:48:01.812Z",
+      "bodyText": "RAG System can become a Trap (And Re-Embedding Isn't The Answer)\n\nBuilding a RAG system with millions of embeddings. Then a better model drops. Now what?\n\nRe-embedding your entire corpus costs thousands in compute, days of downtime, and locks you with the vendor. This isn't just expensive—it's a str…",
+      "links": [],
+      "composite_score": 28.4,
+      "score_label": "🔕 Below Threshold",
+      "passes_threshold": false,
+      "factor_scores": {
+        "engagement": 22.0,
+        "relevance": 26.0,
+        "reusability": 20.0,
+        "novelty": 20.0,
+        "author_expertise": 80.0
+      },
+      "weighted_contributions": {
+        "engagement": 6.6,
+        "relevance": 7.8,
+        "reusability": 4.0,
+        "novelty": 2.0,
+        "author_expertise": 8.0
+      },
+      "factor_breakdowns": {
+        "engagement": {
+          "total_reactions": 6,
+          "reply_count": 1,
+          "depth": 1,
+          "reaction_score": 30.0,
+          "reply_score": 10.0,
+          "depth_score": 20.0
+        },
+        "relevance": {
+          "matched_keywords": [
+            "rag",
+            "embeddings"
+          ],
+          "total_unique_hits": 2,
+          "lead_boost": true
+        },
+        "reusability": {
+          "matched_keywords": [
+            "framework",
+            "api"
+          ],
+          "total_unique_hits": 2,
+          "has_links": false,
+          "link_count": 0,
+          "link_bonus": 0.0
+        },
+        "novelty": {
+          "novelty_signals": [],
+          "signal_points": {}
+        },
+        "author_expertise": {
+          "job_title": "Lead Engineer",
+          "tier_detected": "senior",
+          "matched_signals": [
+            "lead engineer"
+          ],
+          "note": "Seniority informs context only — substance scores decide ranking."
+        }
+      },
+      "is_event": true,
+      "is_tool_review": false,
+      "is_success_story": true,
+      "categories": {
+        "is_event": true,
+        "is_tool_review": false,
+        "is_success_story": true,
+        "event_signals": [
+          "event"
+        ],
+        "tool_review_signals": [
+          "framework"
+        ],
+        "success_story_signals": [
+          "saving",
+          "improvement"
+        ]
+      }
+    },
+    {
+      "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MTMwODkyNjQ1NzQ0NjQifQ",
+      "authorName": "David Caleb",
+      "authorEmail": "david.caleb@apexon.com",
+      "authorJobTitle": "Assistant Manager",
+      "createdAt": "2026-02-05T10:46:06.964Z",
+      "bodyText": "“Claude’s impact will be incremental rather than disruptive in the near term…the role of IT service providers is evolving to complement AI-driven automation rather than being bypassed.”\nSpeaking with The Hindu Business Line, Prasad shares his view on where AI is already creating value, driving autom…",
+      "links": [],
+      "composite_score": 25.3,
+      "score_label": "🔕 Below Threshold",
+      "passes_threshold": false,
+      "factor_scores": {
+        "engagement": 25.0,
+        "relevance": 26.0,
+        "reusability": 0.0,
+        "novelty": 20.0,
+        "author_expertise": 80.0
+      },
+      "weighted_contributions": {
+        "engagement": 7.5,
+        "relevance": 7.8,
+        "reusability": 0.0,
+        "novelty": 2.0,
+        "author_expertise": 8.0
+      },
+      "factor_breakdowns": {
+        "engagement": {
+          "total_reactions": 10,
+          "reply_count": 0,
+          "depth": 0,
+          "reaction_score": 50.0,
+          "reply_score": 0.0,
+          "depth_score": 0.0
+        },
+        "relevance": {
+          "matched_keywords": [
+            "automation",
+            "claude"
+          ],
+          "total_unique_hits": 2,
+          "lead_boost": true
+        },
+        "reusability": {
+          "matched_keywords": [],
+          "total_unique_hits": 0,
+          "has_links": false,
+          "link_count": 0,
+          "link_bonus": 0.0
+        },
+        "novelty": {
+          "novelty_signals": [],
+          "signal_points": {}
+        },
+        "author_expertise": {
+          "job_title": "Assistant Manager",
+          "tier_detected": "senior",
+          "matched_signals": [
+            "manager"
+          ],
+          "note": "Seniority informs context only — substance scores decide ranking."
+        }
+      },
+      "is_event": false,
+      "is_tool_review": false,
+      "is_success_story": true,
+      "categories": {
+        "is_event": false,
+        "is_tool_review": false,
+        "is_success_story": true,
+        "event_signals": [],
+        "tool_review_signals": [
+          "rating"
+        ],
+        "success_story_signals": [
+          "outcome",
+          "impact"
+        ]
+      }
+    },
+    {
+      "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MjMzNTkyMDk1NzAzMDQifQ",
+      "authorName": "David Caleb",
+      "authorEmail": "david.caleb@apexon.com",
+      "authorJobTitle": "Assistant Manager",
+      "createdAt": "2026-02-12T12:48:23.086Z",
+      "bodyText": "Apexon is proud to be a sponsor of Microsoft FabCon 2026. At the conference, we’ll be sharing how enterprises are moving from just-in-case data architecture to just-in-time context engineering on Microsoft Fabric—enabling real-time intelligence and production-ready AI.\nApexon is recognized as a Micr…",
+      "links": [],
+      "composite_score": 15.15,
+      "score_label": "🔕 Below Threshold",
+      "passes_threshold": false,
+      "factor_scores": {
+        "engagement": 2.5,
+        "relevance": 8.0,
+        "reusability": 10.0,
+        "novelty": 20.0,
+        "author_expertise": 80.0
+      },
+      "weighted_contributions": {
+        "engagement": 0.75,
+        "relevance": 2.4,
+        "reusability": 2.0,
+        "novelty": 2.0,
+        "author_expertise": 8.0
+      },
+      "factor_breakdowns": {
+        "engagement": {
+          "total_reactions": 1,
+          "reply_count": 0,
+          "depth": 0,
+          "reaction_score": 5.0,
+          "reply_score": 0.0,
+          "depth_score": 0.0
+        },
+        "relevance": {
+          "matched_keywords": [
+            "agentic"
+          ],
+          "total_unique_hits": 1,
+          "lead_boost": false
+        },
+        "reusability": {
+          "matched_keywords": [
+            "architecture"
+          ],
+          "total_unique_hits": 1,
+          "has_links": false,
+          "link_count": 0,
+          "link_bonus": 0.0
+        },
+        "novelty": {
+          "novelty_signals": [],
+          "signal_points": {}
+        },
+        "author_expertise": {
+          "job_title": "Assistant Manager",
+          "tier_detected": "senior",
+          "matched_signals": [
+            "manager"
+          ],
+          "note": "Seniority informs context only — substance scores decide ranking."
+        }
+      },
+      "is_event": true,
+      "is_tool_review": false,
+      "is_success_story": false,
+      "categories": {
+        "is_event": true,
+        "is_tool_review": false,
+        "is_success_story": false,
+        "event_signals": [
+          "conference"
+        ],
+        "tool_review_signals": [],
+        "success_story_signals": [
+          "production-ready"
+        ]
+      }
+    },
+    {
+      "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MjM0Mjg0MTQyOTE5NjgifQ",
+      "authorName": "Gautam Gairola",
+      "authorEmail": "gautam.gairola@apexon.com",
+      "authorJobTitle": "Senior Analyst",
+      "createdAt": "2026-02-12T13:57:07.080Z",
+      "bodyText": "🔵 ROUND 1 UPDATE – WHY SKILLING MATTERS\n\n\n💡 Round 1 Insight Drop\n\n\n\"Every Major shift creates anxiety before creating an opportunity\"-Raj\n\nThe panel is diving into how learning agility directly impacts delivery quality, client trust, and growth in an AI-first world.\nMore powerful insights coming up.…",
+      "links": [],
+      "composite_score": 14.65,
+      "score_label": "🔕 Below Threshold",
+      "passes_threshold": false,
+      "factor_scores": {
+        "engagement": 7.5,
+        "relevance": 8.0,
+        "reusability": 10.0,
+        "novelty": 20.0,
+        "author_expertise": 60.0
+      },
+      "weighted_contributions": {
+        "engagement": 2.25,
+        "relevance": 2.4,
+        "reusability": 2.0,
+        "novelty": 2.0,
+        "author_expertise": 6.0
+      },
+      "factor_breakdowns": {
+        "engagement": {
+          "total_reactions": 3,
+          "reply_count": 0,
+          "depth": 0,
+          "reaction_score": 15.0,
+          "reply_score": 0.0,
+          "depth_score": 0.0
+        },
+        "relevance": {
+          "matched_keywords": [
+            "genai"
+          ],
+          "total_unique_hits": 1,
+          "lead_boost": false
+        },
+        "reusability": {
+          "matched_keywords": [
+            "api"
+          ],
+          "total_unique_hits": 1,
+          "has_links": false,
+          "link_count": 0,
+          "link_bonus": 0.0
+        },
+        "novelty": {
+          "novelty_signals": [],
+          "signal_points": {}
+        },
+        "author_expertise": {
+          "job_title": "Senior Analyst",
+          "tier_detected": "practitioner",
+          "matched_signals": [
+            "analyst"
+          ],
+          "note": "Seniority informs context only — substance scores decide ranking."
+        }
+      },
+      "is_event": false,
+      "is_tool_review": false,
+      "is_success_story": true,
+      "categories": {
+        "is_event": false,
+        "is_tool_review": false,
+        "is_success_story": true,
+        "event_signals": [],
+        "tool_review_signals": [],
+        "success_story_signals": [
+          "impact",
+          "client"
+        ]
+      }
+    },
+    {
+      "id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3MjMzODgxNDAxMDE2MzIifQ",
+      "authorName": "Gautam Gairola",
+      "authorEmail": "gautam.gairola@apexon.com",
+      "authorJobTitle": "Senior Analyst",
+      "createdAt": "2026-02-12T13:17:07.871Z",
+      "bodyText": "⏳ 15 minutes to go! Fireside Chat on Skilling #TheApexonPromise\n\n\nWe’re getting ready for our Fireside Chat exploring how continuous learning powers future-ready careers in an AI-led world.\nJoin us as our leaders share insights on growth, client impact, and what truly differentiates talent today.\n\n\n…",
+      "links": [],
+      "composite_score": 8.75,
+      "score_label": "🔕 Below Threshold",
+      "passes_threshold": false,
+      "factor_scores": {
+        "engagement": 2.5,
+        "relevance": 0,
+        "reusability": 0.0,
+        "novelty": 20.0,
+        "author_expertise": 60.0
+      },
+      "weighted_contributions": {
+        "engagement": 0.75,
+        "relevance": 0.0,
+        "reusability": 0.0,
+        "novelty": 2.0,
+        "author_expertise": 6.0
+      },
+      "factor_breakdowns": {
+        "engagement": {
+          "total_reactions": 1,
+          "reply_count": 0,
+          "depth": 0,
+          "reaction_score": 5.0,
+          "reply_score": 0.0,
+          "depth_score": 0.0
+        },
+        "relevance": {
+          "matched_keywords": [],
+          "total_unique_hits": 0,
+          "lead_boost": false
+        },
+        "reusability": {
+          "matched_keywords": [],
+          "total_unique_hits": 0,
+          "has_links": false,
+          "link_count": 0,
+          "link_bonus": 0.0
+        },
+        "novelty": {
+          "novelty_signals": [],
+          "signal_points": {}
+        },
+        "author_expertise": {
+          "job_title": "Senior Analyst",
+          "tier_detected": "practitioner",
+          "matched_signals": [
+            "analyst"
+          ],
+          "note": "Seniority informs context only — substance scores decide ranking."
+        }
+      },
+      "is_event": false,
+      "is_tool_review": false,
+      "is_success_story": true,
+      "categories": {
+        "is_event": false,
+        "is_tool_review": false,
+        "is_success_story": true,
+        "event_signals": [],
+        "tool_review_signals": [
+          "exploring"
+        ],
+        "success_story_signals": [
+          "impact",
+          "client"
+        ]
+      }
+    }
+  ]
+}
