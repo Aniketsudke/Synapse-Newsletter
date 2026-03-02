@@ -68,17 +68,13 @@ CONFIG: dict[str, Any] = {
     },
     "distribution": {
         "email": {
-            "enabled":      False,         
+            "enabled":      False,
             "smtp_host":    "smtp.office365.com",
             "smtp_port":    587,
             "use_tls":      True,
             "from_address": "ai-synapse@apexon.com",
             "from_name":    "AI Synapse Newsletter",
             "to_addresses": ["ai-community@apexon.com"],
-        },
-        "teams": {
-            "enabled":          False,     
-            "summary_max_chars": 400,
         },
     },
 

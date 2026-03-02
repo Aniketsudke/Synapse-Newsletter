@@ -15,7 +15,7 @@ _MAX_CHARS   = 2000
 
 
 def _load_scrub_prompt() -> str:
-    from src.processing.prompts import SCRUB_CHECK
+    from src.prompts import SCRUB_CHECK
     return SCRUB_CHECK
 
 

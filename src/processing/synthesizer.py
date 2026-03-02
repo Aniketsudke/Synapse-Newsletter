@@ -117,16 +117,16 @@ class SynthesizedPost:
 
 
 class PromptLoader:
-    """Loads prompt templates from the src.processing.prompts package."""
+    """Loads prompt templates from the src.prompts package."""
 
     def __init__(self) -> None:
-        from src.processing.prompts import get_prompt
+        from src.prompts import get_prompt
         self._get_prompt = get_prompt
 
     def load(self, key: str) -> str:
         prompt = self._get_prompt(key)
         if not prompt:
-            raise KeyError(f"Prompt '{key}' not found in src.processing.prompts")
+            raise KeyError(f"Prompt '{key}' not found in src.prompts")
         return prompt
 
     def fill(self, key: str, **kwargs: Any) -> str:
@@ -141,7 +141,7 @@ class Synthesizer:
     Configuration
     -------------
     - LLM provider/model: src/config/llm_config.py
-    - Prompt templates:   src.processing.prompts module
+    - Prompt templates:   src.prompts module
     - API keys:           .env  (or environment variables)
 
     Usage

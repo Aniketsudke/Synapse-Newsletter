@@ -3,14 +3,11 @@ from __future__ import annotations
 import json
 import os
 import smtplib
-import textwrap
 from datetime import datetime, timezone
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from pathlib import Path
 from typing import Any
-from urllib import request as urllib_request
-from urllib.error import URLError
 
 from src.newsletter.assembler import AssembledNewsletter
 from src.newsletter.state import NewsletterDraft, NewsletterStateManager
@@ -51,10 +48,8 @@ class NewsletterDistributor:
     def __init__(self) -> None:
         cfg             = _load_cfg()
         self._dist_cfg  = cfg.get("distribution", {})
-        self._branding  = cfg.get("branding", {})
         self._out_cfg   = cfg.get("output", {})
         self._email_cfg = self._dist_cfg.get("email", {})
-        self._teams_cfg = self._dist_cfg.get("teams", {})
 
     def distribute(
         self,
@@ -69,10 +64,6 @@ class NewsletterDistributor:
         if self._email_cfg.get("enabled", False):
             any_active = True
             self._send_email(newsletter, html_path, result)
-
-        if self._teams_cfg.get("enabled", False):
-            any_active = True
-            self._post_to_teams(newsletter, result)
 
         if not any_active:
             info_path = self._save_distribution_info(newsletter, html_path)
@@ -101,10 +92,10 @@ class NewsletterDistributor:
             result.add("email", False, "No recipient addresses configured")
             return
 
-        from_addr  = self._email_cfg.get("from_address", user)
-        from_name  = self._email_cfg.get("from_name", "AI Synapse Newsletter")
-        subject    = f"[AI Synapse] Issue {newsletter.issue_number} · {newsletter.issue_date}"
-        html_body  = html_path.read_text(encoding="utf-8") if html_path.is_file() else ""
+        from_addr = self._email_cfg.get("from_address", user)
+        from_name = self._email_cfg.get("from_name", "AI Synapse Newsletter")
+        subject   = f"[AI Synapse] Issue {newsletter.issue_number} · {newsletter.issue_date}"
+        html_body = html_path.read_text(encoding="utf-8") if html_path.is_file() else ""
 
         msg = MIMEMultipart("alternative")
         msg["Subject"] = subject
@@ -123,39 +114,6 @@ class NewsletterDistributor:
             result.add("email", True, f"Sent to {len(to_addrs)} recipient(s)")
         except (smtplib.SMTPException, OSError) as e:
             result.add("email", False, str(e))
-
-    def _post_to_teams(
-        self,
-        newsletter: AssembledNewsletter,
-        result:     DistributionResult,
-    ) -> None:
-        url = os.environ.get("TEAMS_WEBHOOK_URL")
-        if not url:
-            result.add("teams", False, "TEAMS_WEBHOOK_URL not set")
-            return
-
-        summary = self._build_teams_summary(newsletter)
-        card    = {
-            "@type":      "MessageCard",
-            "@context":   "https://schema.org/extensions",
-            "themeColor": self._branding.get("accent_color", "0057A8").lstrip("#"),
-            "summary":    f"AI Synapse Issue {newsletter.issue_number}",
-            "sections":   [{
-                "activityTitle":    f"AI Synapse · Issue {newsletter.issue_number}",
-                "activitySubtitle": newsletter.issue_date,
-                "text":             summary,
-            }],
-        }
-        try:
-            data = json.dumps(card).encode("utf-8")
-            req  = urllib_request.Request(
-                url, data=data, headers={"Content-Type": "application/json"}
-            )
-            with urllib_request.urlopen(req, timeout=15) as resp:
-                ok = resp.status == 200
-            result.add("teams", ok, "Posted" if ok else f"HTTP {resp.status}")
-        except URLError as e:
-            result.add("teams", False, str(e))
 
     def _save_distribution_info(
         self,
@@ -178,13 +136,3 @@ class NewsletterDistributor:
             encoding="utf-8",
         )
         return info
-
-    def _build_teams_summary(self, newsletter: AssembledNewsletter) -> str:
-        parts: list[str] = []
-        for section in newsletter.sections:
-            if section.is_empty or section.key == "quick_links":
-                continue
-            parts.append(f"**{section.label}** ({len(section.posts)})")
-            for p in section.posts[:2]:
-                parts.append(f"• {p.headline}")
-        return textwrap.shorten("\n".join(parts), width=400, placeholder="…")

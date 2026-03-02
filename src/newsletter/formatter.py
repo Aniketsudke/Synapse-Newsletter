@@ -16,10 +16,6 @@ def _load_cfg() -> dict:
     return get_newsletter_config()
 
 
-# ─────────────────────────────────────────────────────────────────────────────
-# Result
-# ─────────────────────────────────────────────────────────────────────────────
-
 @dataclass
 class FormatterResult:
     html_path: Path
@@ -34,25 +30,8 @@ class FormatterResult:
         }
 
 
-# ─────────────────────────────────────────────────────────────────────────────
-# HTML Template
-# Manages all HTML email rendering. Edit this class to change the template.
-# ─────────────────────────────────────────────────────────────────────────────
-
 class NewsletterHtmlTemplate:
-    """
-    Single source of truth for the AI Synapse HTML email template.
 
-    Section rendering strategy:
-      - editors_pick  → full spotlight card (gradient, large type, takeaway block)
-      - standard      → bordered cards with headline / insight / takeaway
-      - quick_links   → compact scored-link table (score · headline · author)
-
-    To customise the design, edit the constants below or override
-    individual _section_*() methods.
-    """
-
-    # ── Design tokens ─────────────────────────────────────────────────────────
     ACCENT = "#0057A8"
     BG     = "#F4F7FB"
     CARD   = "#FFFFFF"
@@ -62,7 +41,6 @@ class NewsletterHtmlTemplate:
     WARN   = "#B91C1C"
     FONT   = "Arial, Helvetica, sans-serif"
 
-    # ── Entry points ─────────────────────────────────────────────────────────
 
     def render(self, nl: AssembledNewsletter, is_draft: bool) -> str:
         b      = nl.branding
@@ -131,7 +109,6 @@ class NewsletterHtmlTemplate:
 </body>
 </html>"""
 
-    # ── Template sections ─────────────────────────────────────────────────────
 
     def _draft_banner(self) -> str:
         return (
@@ -262,7 +239,6 @@ class NewsletterHtmlTemplate:
         </table>
       </td></tr>"""
 
-    # ── Reusable flag snippets ─────────────────────────────────────────────
 
     def _review_flag_block(self, post) -> str:
         return (
@@ -279,11 +255,6 @@ class NewsletterHtmlTemplate:
 
 
 class NewsletterFormatter:
-    """
-    Produces two output artefacts per issue:
-      • HTML  (.html) — email-safe HTML rendered by NewsletterHtmlTemplate
-      • JSON  (.json) — structured data for the API / frontend
-    """
 
     def __init__(self) -> None:
         cfg             = _load_cfg()

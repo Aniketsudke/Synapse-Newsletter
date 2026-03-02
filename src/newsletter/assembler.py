@@ -9,10 +9,6 @@ from src.processing.synthesizer import SynthesizedPost
 PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 
 
-# ─────────────────────────────────────────────────────────────────────────────
-# Data models
-# ─────────────────────────────────────────────────────────────────────────────
-
 @dataclass
 class NewsletterSection:
     key:   str
@@ -58,28 +54,12 @@ class AssembledNewsletter:
 
     @property
     def editors_pick(self) -> SynthesizedPost | None:
-        """Return the single Editor's Pick post, or None."""
         sec = self.get_section("editors_pick")
         return sec.posts[0] if sec and sec.posts else None
 
 
-# ─────────────────────────────────────────────────────────────────────────────
-# Assembler
-# ─────────────────────────────────────────────────────────────────────────────
-
 class NewsletterAssembler:
-    """
-    Routes scored + scrubbed posts into the AI Synapse section template.
-
-    Routing priority (highest composite_score wins):
-      1. Editor's Pick   — top-scoring post (any category except error)
-      2. Applied AI      — category: success_story
-      3. Experiments & Builds — category: experiment, with keyword-signal fallback
-      4. Tools & Frameworks  — category: tool_review
-      5. Events & Community  — category: event
-      6. Quick Links     — all remaining posts that meet min_score (target 5–10)
-    """
-
+   
     def __init__(self) -> None:
         from src.config.newsletter_config import get_newsletter_config
         cfg = get_newsletter_config()
@@ -88,8 +68,6 @@ class NewsletterAssembler:
         self._sec_cfg    = cfg.get("sections", {})
         self._review_cfg = cfg.get("review", {})
         self._out_cfg    = cfg.get("output", {})
-
-    # ── public ──────────────────────────────────────────────────────────────
 
     def assemble(
         self,
@@ -101,14 +79,11 @@ class NewsletterAssembler:
         placed: set[str] = set()
 
         sections: list[NewsletterSection] = [
-            # 1. Editor's Pick — single highest-scoring post (synthesis highlight)
             self._route_top_score(ranked, placed, "editors_pick"),
-            # 2–5. Category-routed sections
             self._route_by_category(ranked, placed, "applied_ai"),
             self._route_by_category_with_fallback(ranked, placed, "experiments_builds"),
             self._route_by_category(ranked, placed, "tools_frameworks"),
             self._route_by_category(ranked, placed, "events_community"),
-            # 6. Quick Links — 5–10 notable remainder posts
             self._route_remainder(ranked, placed, "quick_links"),
         ]
 
@@ -127,7 +102,6 @@ class NewsletterAssembler:
             unplaced_post_ids=unplaced,
         )
 
-    # ── routing helpers ──────────────────────────────────────────────────────
 
     def _route_top_score(
         self,
@@ -135,7 +109,6 @@ class NewsletterAssembler:
         placed:      set[str],
         section_key: str,
     ) -> NewsletterSection:
-        """Pick the single highest-scoring post for the Editor's Pick spotlight."""
         cfg   = self._sec_cfg.get(section_key, {})
         limit = int(cfg.get("max_posts", 1))
         posts = []
@@ -153,7 +126,6 @@ class NewsletterAssembler:
         placed:      set[str],
         section_key: str,
     ) -> NewsletterSection:
-        """Fill a section from posts matching a set of category keys."""
         cfg        = self._sec_cfg.get(section_key, {})
         limit      = int(cfg.get("max_posts", 3))
         categories = cfg.get("categories", [])
@@ -174,18 +146,13 @@ class NewsletterAssembler:
         placed:      set[str],
         section_key: str,
     ) -> NewsletterSection:
-        """
-        Fill a section by category first; fall back to keyword-signal matching
-        if the category alone doesn't reach max_posts.  Used for
-        'Experiments & Builds' which may span multiple input categories.
-        """
+        
         cfg        = self._sec_cfg.get(section_key, {})
         limit      = int(cfg.get("max_posts", 3))
         categories = cfg.get("categories", [])
         signals    = [s.lower() for s in cfg.get("signals", [])]
         posts      = []
 
-        # Pass 1: category match
         for p in ranked:
             if p.post_id in placed:
                 continue
@@ -195,7 +162,6 @@ class NewsletterAssembler:
                 if len(posts) >= limit:
                     break
 
-        # Pass 2: keyword-signal fallback to fill remaining slots
         if len(posts) < limit and signals:
             for p in ranked:
                 if p.post_id in placed:
@@ -215,11 +181,7 @@ class NewsletterAssembler:
         placed:      set[str],
         section_key: str,
     ) -> NewsletterSection:
-        """
-        Collect all remaining notable posts for the Quick Links section.
-        Targets 5–10 posts; anything that meets min_score and isn't already
-        placed qualifies.
-        """
+        
         cfg       = self._sec_cfg.get(section_key, {})
         limit     = int(cfg.get("max_posts", 10))
         min_score = float(cfg.get("min_score", 30.0))

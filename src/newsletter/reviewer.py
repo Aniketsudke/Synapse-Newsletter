@@ -1,17 +1,3 @@
-"""
-newsletter/reviewer.py
------------------------
-Editorial Review Workflow
-==========================
-
-Presents the Markdown draft summary in the terminal and captures
-an Approve / Reject / Skip decision, updating the state machine.
-
-Two modes:
-  1. CLI Interactive (manual)  — invoked via internal scripts if needed
-  2. API review (default)      — approve/reject issued via FastAPI POST endpoints
-"""
-
 from __future__ import annotations
 
 import subprocess

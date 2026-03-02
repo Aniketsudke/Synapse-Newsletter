@@ -7,7 +7,7 @@ CONFIG: dict[str, Any] = {
         "provider": "openai",
 
         "openai": {
-            "model":               "gpt-4o-mini",   
+            "model":               "gpt-5-mini",   
             "timeout_seconds":     20,               
             "retry_attempts":      2,                
             "retry_delay_seconds": 1,
