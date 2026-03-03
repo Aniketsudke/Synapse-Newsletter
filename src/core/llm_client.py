@@ -148,19 +148,39 @@ class OpenAIClient(LLMClient):
     def _complete(self, system_prompt: str, user_prompt: str) -> LLMResponse:
         def _call():
             t0   = time.perf_counter()
-            resp = self._client.chat.completions.create(
-                model=self._model,
-                temperature=float(self._provider_cfg.get("temperature", 0.3)),
-                max_tokens=int(self._provider_cfg.get("max_tokens", 600)),
-                response_format={"type": "json_object"},
-                messages=[
-                    {"role": "system", "content": system_prompt},
-                    {"role": "user",   "content": user_prompt},
-                ],
-            )
+            
+            model_lower = self._model.lower()
+            is_new_model = any(m in model_lower for m in ["o1", "o3", "gpt-5"])
+            
+            if is_new_model:
+                # Reasoning models often need a combined user prompt and higher token limits
+                combined_prompt = f"INSTRUCTIONS:\n{system_prompt}\n\nINPUT:\n{user_prompt}"
+                kwargs = {
+                    "model": self._model,
+                    "messages": [{"role": "user", "content": combined_prompt}],
+                    "max_completion_tokens": max(2048, int(self._provider_cfg.get("max_tokens", 600) * 2)),
+                }
+                if "temperature" in self._provider_cfg:
+                    kwargs["temperature"] = 1.0
+            else:
+                kwargs = {
+                    "model": self._model,
+                    "messages": [
+                        {"role": "system", "content": system_prompt},
+                        {"role": "user",   "content": user_prompt},
+                    ],
+                    "max_tokens": int(self._provider_cfg.get("max_tokens", 600)),
+                    "temperature": float(self._provider_cfg.get("temperature", 0.3)),
+                    "response_format": {"type": "json_object"},
+                }
+
+            resp = self._client.chat.completions.create(**kwargs)
             latency = int((time.perf_counter() - t0) * 1000)
+            
+            content = resp.choices[0].message.content or ""
+            
             return LLMResponse(
-                text=resp.choices[0].message.content,
+                text=content,
                 provider="openai",
                 model=self._model,
                 prompt_tokens=resp.usage.prompt_tokens,

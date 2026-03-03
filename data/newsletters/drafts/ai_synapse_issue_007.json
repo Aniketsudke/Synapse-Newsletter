@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "issue_number": 7,
+    "issue_label": "Vol.7",
+    "issue_date": "2026-03-03",
+    "is_draft": true,
+    "name": "AI Synapse",
+    "tagline": "Apexon AI Community · Signal Over Noise",
+    "accent_color": "#0057A8",
+    "total_posts": 1,
+    "generated_at": "2026-03-03T12:36:01.433641+00:00"
+  },
+  "sections": [
+    {
+      "key": "editors_pick",
+      "label": "Editor's Pick",
+      "post_count": 1,
+      "posts": [
+        {
+          "post_id": "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3Mjg4OTg2Njc2Njc0NTYifQ",
+          "headline": "Graph + Vector RAG for real-time, multi-tenant enterprise Q&A",
+          "insight": "Enterprises need instant, context-rich answers from live systems. Fuse a graph database with vector embeddings into a relationship-aware RAG: ingest live connectors (Athena/Glue), store relationships in a graph DB (Neptune), match embeddings semantically and by graph relations, and generate responses via LLMs on AWS Bedrock. Wrap with multi-tenant isolation and RBAC for governance-ready scale.",
+          "takeaway": "Build a graph-backed vector RAG with real-time connectors, semantic+relationship retrieval, and RBAC to deliver secure, multi-tenant NL answers.",
+          "category_label": "🏆 Success Story",
+          "source_author": "Ranjan Prajapati, Program Manager",
+          "composite_score": 58.9,
+          "synthesis_mode": "llm",
+          "llm_provider": "openai",
+          "risk_level": "low",
+          "human_review_required": false,
+          "review_flags": []
+        }
+      ]
+    },
+    {
+      "key": "applied_ai",
+      "label": "Applied AI",
+      "post_count": 0,
+      "posts": []
+    },
+    {
+      "key": "experiments_builds",
+      "label": "Experiments & Builds",
+      "post_count": 0,
+      "posts": []
+    },
+    {
+      "key": "tools_frameworks",
+      "label": "Tools & Frameworks",
+      "post_count": 0,
+      "posts": []
+    },
+    {
+      "key": "events_community",
+      "label": "Events & Community",
+      "post_count": 0,
+      "posts": []
+    },
+    {
+      "key": "quick_links",
+      "label": "Quick Links",
+      "post_count": 0,
+      "posts": []
+    }
+  ],
+  "footer": {
+    "contribution_link": "https://engage.cloud.microsoft/apexon-ai-community",
+    "feedback_link": "https://forms.apexon.com/ai-synapse-feedback"
+  }
+}

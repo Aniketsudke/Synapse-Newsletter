@@ -1,0 +1,86 @@
+{
+  "4": {
+    "issue_number": 4,
+    "status": "review",
+    "created_at": "2026-03-03T11:05:06.023927+00:00",
+    "updated_at": "2026-03-03T11:05:06.083813+00:00",
+    "html_path": "D:\\Progarming\\apexon\\Newsletter-Agent\\data\\newsletters\\drafts\\ai_synapse_issue_004.html",
+    "json_path": "D:\\Progarming\\apexon\\Newsletter-Agent\\data\\newsletters\\drafts\\ai_synapse_issue_004.json",
+    "publish_date": "2026-03-09",
+    "review_deadline": "2026-03-04",
+    "approved_by": null,
+    "approved_at": null,
+    "rejected_reason": null,
+    "sent_at": null,
+    "reviewer_notes": "",
+    "post_ids": [
+      "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3Mjg4OTg2Njc2Njc0NTYifQ"
+    ],
+    "edit_log": [],
+    "days_until_deadline": 1,
+    "is_overdue": false
+  },
+  "5": {
+    "issue_number": 5,
+    "status": "review",
+    "created_at": "2026-03-03T12:24:19.863530+00:00",
+    "updated_at": "2026-03-03T12:24:19.900795+00:00",
+    "html_path": "D:\\Progarming\\apexon\\Newsletter-Agent\\data\\newsletters\\drafts\\ai_synapse_issue_005.html",
+    "json_path": "D:\\Progarming\\apexon\\Newsletter-Agent\\data\\newsletters\\drafts\\ai_synapse_issue_005.json",
+    "publish_date": "2026-03-09",
+    "review_deadline": "2026-03-04",
+    "approved_by": null,
+    "approved_at": null,
+    "rejected_reason": null,
+    "sent_at": null,
+    "reviewer_notes": "",
+    "post_ids": [
+      "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3Mjg4OTg2Njc2Njc0NTYifQ"
+    ],
+    "edit_log": [],
+    "days_until_deadline": 1,
+    "is_overdue": false
+  },
+  "6": {
+    "issue_number": 6,
+    "status": "review",
+    "created_at": "2026-03-03T12:29:31.190096+00:00",
+    "updated_at": "2026-03-03T12:29:31.211142+00:00",
+    "html_path": "D:\\Progarming\\apexon\\Newsletter-Agent\\data\\newsletters\\drafts\\ai_synapse_issue_006.html",
+    "json_path": "D:\\Progarming\\apexon\\Newsletter-Agent\\data\\newsletters\\drafts\\ai_synapse_issue_006.json",
+    "publish_date": "2026-03-09",
+    "review_deadline": "2026-03-04",
+    "approved_by": null,
+    "approved_at": null,
+    "rejected_reason": null,
+    "sent_at": null,
+    "reviewer_notes": "",
+    "post_ids": [
+      "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3Mjg4OTg2Njc2Njc0NTYifQ"
+    ],
+    "edit_log": [],
+    "days_until_deadline": 1,
+    "is_overdue": false
+  },
+  "7": {
+    "issue_number": 7,
+    "status": "review",
+    "created_at": "2026-03-03T12:36:01.434774+00:00",
+    "updated_at": "2026-03-03T12:36:01.473570+00:00",
+    "html_path": "D:\\Progarming\\apexon\\Newsletter-Agent\\data\\newsletters\\drafts\\ai_synapse_issue_007.html",
+    "json_path": "D:\\Progarming\\apexon\\Newsletter-Agent\\data\\newsletters\\drafts\\ai_synapse_issue_007.json",
+    "publish_date": "2026-03-09",
+    "review_deadline": "2026-03-04",
+    "approved_by": null,
+    "approved_at": null,
+    "rejected_reason": null,
+    "sent_at": null,
+    "reviewer_notes": "",
+    "post_ids": [
+      "eyJfdHlwZSI6Ik1lc3NhZ2UiLCJpZCI6IjM3Mjg4OTg2Njc2Njc0NTYifQ"
+    ],
+    "edit_log": [],
+    "days_until_deadline": 1,
+    "is_overdue": false
+  }
+}

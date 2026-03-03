@@ -90,8 +90,6 @@ class SignalScorer:
             factor_breakdowns[factor_name]      = breakdown
             weighted_contributions[factor_name] = raw_score * weight
 
-        # Reserve placeholder slots for LLM-injected factors so the dict
-        # shape is always consistent even before LLM runs.
         for llm_factor in ("novelty", "reusability"):
             factor_scores[llm_factor]          = 0.0
             factor_breakdowns[llm_factor]      = {"source": "pending_llm"}
@@ -180,4 +178,4 @@ class SignalScorer:
             return "Notable"
         if score >= 40:
             return "Relevant"
-        return "🔕 Below Threshold"
+        return "Below Threshold"

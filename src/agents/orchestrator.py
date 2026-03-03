@@ -28,9 +28,9 @@ class Orchestrator:
             IngestAgent(),
             ScoringAgent(),
             ScrubAgent(),
-            # SynthesisAgent(),
-            # AssemblyAgent(),
-            # ReviewAgent(),
+            SynthesisAgent(),
+            AssemblyAgent(),
+            ReviewAgent(),
         ]
 
 

@@ -20,4 +20,4 @@ Context: algo_score={composite_score}/100 · top keywords={matched_keywords}
 <POST>{body_text}</POST>
 
 Respond with ONLY valid JSON, no explanation:
-{"novelty_score":<int 1-100>,"novelty_reason":"<one sentence>","novelty_keywords":[<string>],"reusability_score":<int 1-100>,"reusability_reason":"<one sentence>","reusability_keywords":[<string>],"recommendation":"feature"|"include"|"deprioritise"}"""
+{{"novelty_score":<int 1-100>,"novelty_reason":"<one sentence>","novelty_keywords":[<string>],"reusability_score":<int 1-100>,"reusability_reason":"<one sentence>","reusability_keywords":[<string>],"recommendation":"feature"|"include"|"deprioritise"}}"""

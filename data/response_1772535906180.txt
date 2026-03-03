@@ -1,0 +1,39 @@
+event: progress
+data: {"step": 1, "label": "Scanning Viva Engage posts\u2026", "status": "running", "agent": "IngestAgent"}
+
+event: progress
+data: {"step": 1, "label": "[IngestAgent] Ingested 20 posts from raw_data.json", "status": "success", "agent": "IngestAgent", "duration_ms": 0.8452999973087572, "output_summary": {"post_count": 20, "data_file": "D:\\Progarming\\apexon\\Newsletter-Agent\\data\\raw\\raw_data.json", "date_filter": {"since": null, "until": null}}}
+
+event: progress
+data: {"step": 2, "label": "Scoring by impact, reusability, and novelty\u2026", "status": "running", "agent": "ScoringAgent"}
+
+event: progress
+data: {"step": 2, "label": "1 posts scored | 0 LLM-qualified | top 1 selected", "status": "success", "agent": "ScoringAgent", "duration_ms": 7.13000000177999, "output_summary": {"total_scored": 20, "passed": 1, "display_count": 1, "llm_assessed": 0, "llm_provider": "openai"}}
+
+event: progress
+data: {"step": 3, "label": "Auto-scrubbing sensitive content\u2026", "status": "running", "agent": "ScrubAgent"}
+
+event: progress
+data: {"step": 3, "label": "[ScrubAgent] 0/1 posts modified \u00b7 0 redactions \u00b7 0 review flags \u00b7 0 LLM checks (0 extra redactions)", "status": "success", "agent": "ScrubAgent", "duration_ms": 6296.312899998156, "output_summary": {"total_scrubbed": 1, "modified": 0, "high_risk": 0, "medium_risk": 0, "total_redactions": 0, "review_flags": 0, "llm_checks": 0, "llm_redactions": 0, "llm_flags_added": 0, "llm_provider": "openai"}}
+
+event: progress
+data: {"step": 4, "label": "Distilling insights via LLM synthesis\u2026", "status": "running", "agent": "SynthesisAgent"}
+
+event: progress
+data: {"step": 4, "label": "[SynthesisAgent] Synthesized 1 posts via openai (error mode) \u2014 1 flagged for review, 1 errors | Categories: 1 error", "status": "success", "agent": "SynthesisAgent", "duration_ms": 3546.817499998724, "output_summary": {"synthesized_count": 1, "error_count": 1, "review_required": 1, "synthesis_mode": "error", "llm_provider": "openai", "llm_model": "gpt-5-mini", "avg_latency_ms": 0, "max_latency_ms": 0, "categories": {"error": 1}, "risk_distribution": {"low": 1}}}
+
+event: progress
+data: {"step": 5, "label": "Assembling newsletter sections\u2026", "status": "running", "agent": "AssemblyAgent"}
+
+event: progress
+data: {"step": 5, "label": "[AssemblyAgent] Issue #4 assembled \u2014 0 active sections, 0 quick link(s)", "status": "success", "agent": "AssemblyAgent", "duration_ms": 61.08519999907003, "output_summary": {"issue_number": 4, "issue_date": "2026-03-03", "publish_date": "2026-03-09", "review_deadline": "2026-03-04", "sections": {"editors_pick": 0, "applied_ai": 0, "experiments_builds": 0, "tools_frameworks": 0, "events_community": 0, "quick_links": 0}, "html_path": "D:\\Progarming\\apexon\\Newsletter-Agent\\data\\newsletters\\drafts\\ai_synapse_issue_004.html", "json_path": "D:\\Progarming\\apexon\\Newsletter-Agent\\data\\newsletters\\drafts\\ai_synapse_issue_004.json"}}
+
+event: progress
+data: {"step": 6, "label": "Routing draft for editorial review\u2026", "status": "running", "agent": "ReviewAgent"}
+
+event: progress
+data: {"step": 6, "label": "[ReviewAgent] Issue #4 queued for editorial review. 1 post(s) flagged for close inspection.", "status": "success", "agent": "ReviewAgent", "duration_ms": 9.989300000597723, "output_summary": {"issue_number": 4, "review_status": "review", "flagged_posts": 1, "approve_endpoint": "/api/newsletters/4/approve", "reject_endpoint": "/api/newsletters/4/reject"}}
+
+event: result
+data: {"run_id": "80fa7685", "started_at": "2026-03-03T11:04:47.766377+00:00", "issue_number": 4, "review_status": "review", "publish_date": "2026-03-09", "review_deadline": "2026-03-04", "score_stats": {"total_posts": 20, "passed_threshold": 1, "filtered_out": 19, "events_detected": 2, "tool_reviews_detected": 0, "success_stories_detected": 6, "experiments_detected": 0, "score_min": 6.75, "score_max": 40.4, "score_mean": 14.88, "threshold": 40.0, "factor_weights": {"engagement": 0.3, "relevance": 0.3, "reusability": 0.2, "novelty": 0.1, "author_expertise": 0.1}, "llm_assessed": 0, "llm_errors": 1, "llm_provider": "openai"}, "scrub_stats": {"total_scrubbed": 1, "modified": 0, "high_risk": 0, "medium_risk": 0, "total_redactions": 0, "review_flags": 0, "llm_checks": 0, "llm_redactions": 0, "llm_flags_added": 0, "llm_provider": "openai"}, "synthesis_stats": {"synthesized_count": 1, "error_count": 1, "review_required": 1, "synthesis_mode": "error", "llm_provider": "openai", "llm_model": "gpt-5-mini", "avg_latency_ms": 0, "max_latency_ms": 0, "categories": {"error": 1}, "risk_distribution": {"low": 1}}, "artifacts": {"html_path": "D:\\Progarming\\apexon\\Newsletter-Agent\\data\\newsletters\\drafts\\ai_synapse_issue_004.html", "json_path": "D:\\Progarming\\apexon\\Newsletter-Agent\\data\\newsletters\\drafts\\ai_synapse_issue_004.json", "is_draft": true}, "agent_log": [{"agent": "IngestAgent", "stage": 1, "status": "success", "message": "[IngestAgent] Ingested 20 posts from raw_data.json", "duration_ms": 0.8, "output_summary": {"post_count": 20, "data_file": "D:\\Progarming\\apexon\\Newsletter-Agent\\data\\raw\\raw_data.json", "date_filter": {"since": null, "until": null}}}, {"agent": "ScoringAgent", "stage": 2, "status": "success", "message": "1 posts scored | 0 LLM-qualified | top 1 selected", "duration_ms": 7.1, "output_summary": {"total_scored": 20, "passed": 1, "display_count": 1, "llm_assessed": 0, "llm_provider": "openai"}}, {"agent": "ScrubAgent", "stage": 3, "status": "success", "message": "[ScrubAgent] 0/1 posts modified \u00b7 0 redactions \u00b7 0 review flags \u00b7 0 LLM checks (0 extra redactions)", "duration_ms": 6296.3, "output_summary": {"total_scrubbed": 1, "modified": 0, "high_risk": 0, "medium_risk": 0, "total_redactions": 0, "review_flags": 0, "llm_checks": 0, "llm_redactions": 0, "llm_flags_added": 0, "llm_provider": "openai"}}, {"agent": "SynthesisAgent", "stage": 4, "status": "success", "message": "[SynthesisAgent] Synthesized 1 posts via openai (error mode) \u2014 1 flagged for review, 1 errors | Categories: 1 error", "duration_ms": 3546.8, "output_summary": {"synthesized_count": 1, "error_count": 1, "review_required": 1, "synthesis_mode": "error", "llm_provider": "openai", "llm_model": "gpt-5-mini", "avg_latency_ms": 0, "max_latency_ms": 0, "categories": {"error": 1}, "risk_distribution": {"low": 1}}}, {"agent": "AssemblyAgent", "stage": 5, "status": "success", "message": "[AssemblyAgent] Issue #4 assembled \u2014 0 active sections, 0 quick link(s)", "duration_ms": 61.1, "output_summary": {"issue_number": 4, "issue_date": "2026-03-03", "publish_date": "2026-03-09", "review_deadline": "2026-03-04", "sections": {"editors_pick": 0, "applied_ai": 0, "experiments_builds": 0, "tools_frameworks": 0, "events_community": 0, "quick_links": 0}, "html_path": "D:\\Progarming\\apexon\\Newsletter-Agent\\data\\newsletters\\drafts\\ai_synapse_issue_004.html", "json_path": "D:\\Progarming\\apexon\\Newsletter-Agent\\data\\newsletters\\drafts\\ai_synapse_issue_004.json"}}, {"agent": "ReviewAgent", "stage": 6, "status": "success", "message": "[ReviewAgent] Issue #4 queued for editorial review. 1 post(s) flagged for close inspection.", "duration_ms": 10.0, "output_summary": {"issue_number": 4, "review_status": "review", "flagged_posts": 1, "approve_endpoint": "/api/newsletters/4/approve", "reject_endpoint": "/api/newsletters/4/reject"}}], "errors": [], "sections": {"editors_pick": {"label": "Editor's Pick", "post_count": 0, "posts": []}, "applied_ai": {"label": "Applied AI", "post_count": 0, "posts": []}, "experiments_builds": {"label": "Experiments & Builds", "post_count": 0, "posts": []}, "tools_frameworks": {"label": "Tools & Frameworks", "post_count": 0, "posts": []}, "events_community": {"label": "Events & Community", "post_count": 0, "posts": []}, "quick_links": {"label": "Quick Links", "post_count": 0, "posts": []}}}
+

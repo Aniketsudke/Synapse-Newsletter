@@ -27,7 +27,7 @@ class ScoringAgent(BaseAgent):
 
     def _execute(self, context: AgentContext) -> dict[str, Any]:
         if not context.posts:
-            raise AgentError(self.name, "No posts — IngestAgent must run first.")
+            raise AgentError(self.name, "[ScoringAgent] No posts — IngestAgent must run first.")
 
         cfg        = ScoringConfig(threshold=context.config.threshold)
         scorer     = SignalScorer(cfg)
@@ -40,7 +40,7 @@ class ScoringAgent(BaseAgent):
         if not display:
             raise AgentError(
                 self.name,
-                f"No posts passed the scoring threshold ({context.config.threshold})."
+                f"[ScoringAgent] No posts passed the scoring threshold ({context.config.threshold})."
                 "Lower the threshold or add more source data.",
                 recoverable=False,
             )

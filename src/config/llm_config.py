@@ -20,16 +20,16 @@ CONFIG: dict[str, Any] = {
 
     "agents": {
         "scoring": {
-            "temperature": 0.1,    
-            "max_tokens":  120,    
+            "temperature": 1.0,    
+            "max_tokens":  1024,    
         },
         "scrub": {
-            "temperature": 0.0,    
-            "max_tokens":  150,    
+            "temperature": 1.0,    
+            "max_tokens":  1024,    
         },
         "synthesis": {
-            "temperature": 0.4,    
-            "max_tokens":  220,    
+            "temperature": 1.0,    
+            "max_tokens":  2048,    
         },
     },
 

@@ -1,0 +1,46 @@
+# Environment
+.env
+venv/
+.venv/
+env/
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Data & Logs
+data/log/
+data/newsletters/
+data/state/
+!data/raw/    # Keep the raw data if needed as a template, or ignore if sensitive
+data/raw/raw_data.json
+
+# Scripts
+trigger_pipeline.py
+verify_logging.py
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
