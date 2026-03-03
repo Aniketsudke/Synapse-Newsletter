@@ -11,7 +11,7 @@ if str(PROJECT_ROOT) not in sys.path:
 from src.constants.keywords import (
     AI_STRATEGY_KEYWORDS,
     EXPERTISE_SENIOR_KEYWORDS,
-    EXPERTISE_PRACTITIONER_KEYWORDS,
+    EXPERTISE_JUNIOR_KEYWORDS,
     EVENT_KEYWORDS,
     TOOL_REVIEW_KEYWORDS,
     SUCCESS_STORY_KEYWORDS,
@@ -93,16 +93,16 @@ def score_author_expertise(post: dict[str, Any], cfg: ExpertiseConfig) -> tuple[
     job_title: str = (post.get("authorJobTitle") or "").lower()
 
     senior_hit       = _keyword_hits(job_title, EXPERTISE_SENIOR_KEYWORDS)
-    practitioner_hit = _keyword_hits(job_title, EXPERTISE_PRACTITIONER_KEYWORDS)
+    junior_hit       = _keyword_hits(job_title, EXPERTISE_JUNIOR_KEYWORDS)
 
     if senior_hit:
         score  = cfg.senior_score
         tier   = "senior"
         signal = senior_hit
-    elif practitioner_hit:
-        score  = cfg.practitioner_score
-        tier   = "practitioner"
-        signal = practitioner_hit
+    elif junior_hit:
+        score  = cfg.junior_score
+        tier   = "junior"
+        signal = junior_hit
     else:
         score  = cfg.default_score
         tier   = "general"

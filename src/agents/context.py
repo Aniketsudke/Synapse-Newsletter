@@ -33,36 +33,28 @@ class AgentContext:
         default_factory=lambda: datetime.now(timezone.utc).isoformat()
     )
 
-    # ── Stage 1: Ingest ───────────────────────────────────────────────────────
     posts: list[dict] = field(default_factory=list)
 
-    # ── Stage 2: Score ────────────────────────────────────────────────────────
     scored_posts:  list["ScoredPost"]  = field(default_factory=list)
-    display_posts: list["ScoredPost"]  = field(default_factory=list)  # filtered, ranked
+    display_posts: list["ScoredPost"]  = field(default_factory=list)
     score_stats:   dict[str, Any]      = field(default_factory=dict)
 
-    # ── Stage 3: Scrub ────────────────────────────────────────────────────────
     scrub_results: list["ScrubResult"] = field(default_factory=list)
     scrub_stats:   dict[str, Any]      = field(default_factory=dict)
 
-    # ── Stage 4: Synthesize ───────────────────────────────────────────────────
     synthesized_posts: list["SynthesizedPost"] = field(default_factory=list)
     synthesis_stats:   dict[str, Any]          = field(default_factory=dict)
 
-    # ── Stage 5: Assemble ─────────────────────────────────────────────────────
     newsletter: "AssembledNewsletter | None"   = None
     artifacts:  "FormatterResult | None"       = None
     issue_number: int | None                   = None
 
-    # ── Stage 6: Review ───────────────────────────────────────────────────────
     review_status: str | None                     = None
     draft: "NewsletterDraft | None"               = None
 
-    # ── Audit trail ───────────────────────────────────────────────────────────
     agent_log:  list[dict[str, Any]] = field(default_factory=list)
     error_log:  list[dict[str, Any]] = field(default_factory=list)
 
-    # ── Methods ───────────────────────────────────────────────────────────────
 
     def record_result(self, result: "AgentResult") -> None:
         self.agent_log.append(result.to_dict())
@@ -86,7 +78,6 @@ class AgentContext:
         return any(not e["recoverable"] for e in self.error_log)
 
     def to_summary(self) -> dict[str, Any]:
-        
         draft = self.draft
         return {
             "run_id":        self.run_id,

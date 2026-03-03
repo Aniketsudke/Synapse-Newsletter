@@ -19,14 +19,14 @@ class SynthesisAgent(BaseAgent):
 
     def _execute(self, context: AgentContext) -> dict[str, Any]:
         if not context.display_posts:
-            raise AgentError(self.name, "No display_posts — ScoringAgent must run first.")
+            raise AgentError(self.name, "[SynthesisAgent] No display_posts — ScoringAgent must run first.")
         if not context.scrub_results:
-            raise AgentError(self.name, "No scrub_results — ScrubAgent must run first.")
+            raise AgentError(self.name, "[SynthesisAgent] No scrub_results — ScrubAgent must run first.")
 
         if len(context.display_posts) != len(context.scrub_results):
             raise AgentError(
                 self.name,
-                f"Mismatch: {len(context.display_posts)} scored posts vs "
+                f"[SynthesisAgent] Mismatch: {len(context.display_posts)} scored posts vs "
                 f"{len(context.scrub_results)} scrub results.",
             )
 
@@ -36,7 +36,7 @@ class SynthesisAgent(BaseAgent):
         )
 
         if not synthesized:
-            raise AgentError(self.name, "Synthesis produced no results.", recoverable=False)
+            raise AgentError(self.name, "[SynthesisAgent] Synthesis produced no results.", recoverable=False)
 
         modes       = [p.synthesis_mode for p in synthesized]
         latencies   = [p.llm_latency_ms for p in synthesized if p.llm_latency_ms]
@@ -81,7 +81,7 @@ class SynthesisAgent(BaseAgent):
 
         return {
             "_message": (
-                f"Synthesized {len(synthesized)} posts via {llm_provider} "
+                f"[SynthesisAgent] Synthesized {len(synthesized)} posts via {llm_provider} "
                 f"({dominant_mode} mode) — "
                 f"{review_cnt} flagged for review, {error_cnt} errors | "
                 f"Categories: {cat_summary}"

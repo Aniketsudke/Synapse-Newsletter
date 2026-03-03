@@ -40,7 +40,7 @@ class ScoringAgent(BaseAgent):
         if not display:
             raise AgentError(
                 self.name,
-                f"No posts passed the scoring threshold ({context.config.threshold}). "
+                f"No posts passed the scoring threshold ({context.config.threshold})."
                 "Lower the threshold or add more source data.",
                 recoverable=False,
             )

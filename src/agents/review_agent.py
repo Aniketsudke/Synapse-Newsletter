@@ -16,7 +16,7 @@ class ReviewAgent(BaseAgent):
     def _execute(self, context: AgentContext) -> dict[str, Any]:
         if context.draft is None:
             return {
-                "_message":    "Review skipped — no draft produced (assembly=False).",
+                "_message":"[ReviewAgent] Review skipped — no draft produced (assembly=False).",
                 "skipped":     True,
             }
 
@@ -36,7 +36,7 @@ class ReviewAgent(BaseAgent):
 
         return {
             "_message":        (
-                f"Issue #{context.issue_number} queued for editorial review. "
+                f"[ReviewAgent] Issue #{context.issue_number} queued for editorial review. "
                 f"{review_flags} post(s) flagged for close inspection."
             ),
             "issue_number":    context.issue_number,

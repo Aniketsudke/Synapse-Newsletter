@@ -99,9 +99,9 @@ class EditorialReviewer:
         print(f"{'═'*72}\n")
         for section in newsletter.sections:
             if section.is_empty:
-                print(f"  {section.label:<30} [empty]")
+                print(f"[Reviewer]  {section.label:<30} [empty]")
             else:
-                print(f"  {section.label:<30} {len(section.posts)} post(s)")
+                print(f"[Reviewer]  {section.label:<30} {len(section.posts)} post(s)")
                 for p in section.posts:
                     risk = f"  ⚠️ {p.risk_level}" if p.risk_level != "low" else ""
                     flag = "  👁 REVIEW" if p.human_review_required else ""
@@ -110,7 +110,7 @@ class EditorialReviewer:
         review_ct = sum(1 for s in newsletter.sections
                         for p in s.posts if p.human_review_required)
         if review_ct:
-            print(f"\n  ⚠️  {review_ct} post(s) flagged — verify before approving.")
+            print(f"\n[Reviewer]  ⚠️  {review_ct} post(s) flagged — verify before approving.")
 
     @staticmethod
     def _open_file(path: Path) -> None:

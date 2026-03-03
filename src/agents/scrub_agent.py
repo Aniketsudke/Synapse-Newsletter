@@ -38,7 +38,7 @@ class ScrubAgent(BaseAgent):
 
     def _execute(self, context: AgentContext) -> dict[str, Any]:
         if not context.display_posts:
-            raise AgentError(self.name, "No display_posts — ScoringAgent must run first.")
+            raise AgentError(self.name, "[ScrubAgent] No display_posts — ScoringAgent must run first.")
 
         results: list[ScrubResult] = []
         llm_checks      = 0
@@ -61,7 +61,7 @@ class ScrubAgent(BaseAgent):
 
             except Exception as exc:
                 print(
-                    f"  [ScrubAgent][WARN] LLM scrub check failed for "
+                    f"[ScrubAgent][WARN] LLM scrub check failed for "
                     f"{sp.post.get('id', '?')}: {exc}"
                 )
 
@@ -89,7 +89,7 @@ class ScrubAgent(BaseAgent):
 
         return {
             "_message": (
-                f"{modified_ct}/{len(results)} posts modified · "
+                f"[ScrubAgent] {modified_ct}/{len(results)} posts modified · "
                 f"{redaction_ct} redactions · "
                 f"{flag_ct} review flags · "
                 f"{llm_checks} LLM checks ({llm_redactions} extra redactions)"
@@ -124,7 +124,6 @@ class ScrubAgent(BaseAgent):
 
         data = self._llm.complete_json(system_prompt, user_prompt)
 
-        # ── Apply LLM-identified redactions ──────────────────────────────────
         redactions = data.get("redactions", [])
         if isinstance(redactions, list):
             for entry in redactions:
@@ -146,25 +145,20 @@ class ScrubAgent(BaseAgent):
                             "source":      "llm_layer2",
                         })
 
-        # ── Apply LLM-provided revised_text (when no individual redactions) ──
         revised = data.get("revised_text", "").strip()
         if revised and revised != scrub.cleaned_text and not redactions:
             scrub.cleaned_text = revised
             scrub.was_modified = True
-
-        # ── Merge review flags ───────────────────────────────────────────────
         llm_flags = data.get("review_flags", [])
         if isinstance(llm_flags, list):
             for flag in llm_flags:
                 if flag and flag not in scrub.human_review_flags:
                     scrub.human_review_flags.append(str(flag))
 
-        # ── Escalate risk if LLM says unsafe ─────────────────────────────────
         is_safe = bool(data.get("is_safe", True))
         if not is_safe:
             scrub.risk_level = _escalate_risk(scrub.risk_level, "medium")
 
-        # ── Escalate based on what LLM actually added ─────────────────────────
         high_cats = {"credential", "security", "pii"}
         if any(e.get("source") == "llm_layer2" and e["category"] in high_cats
                for e in scrub.redaction_log):
@@ -172,11 +166,9 @@ class ScrubAgent(BaseAgent):
 
         return scrub
 
-    # ── Helpers ───────────────────────────────────────────────────────────────
 
     @staticmethod
     def _infer_category(sp: Any) -> str:
-        """Map scorer category flags to a human-readable label for the LLM prompt."""
         if getattr(sp, "is_success_story", False):
             return "success_story"
         if getattr(sp, "is_tool_review", False):

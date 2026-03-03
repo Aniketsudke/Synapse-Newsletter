@@ -14,11 +14,8 @@ class DataParser:
         with self.data_path.open(encoding="utf-8") as f:
             raw = json.load(f)
 
-        # ── Auto-detect JSON format ─────────────────────────────────────────
-        # Format A: flat list of pre-parsed post dicts (raw_data.json style)
-        # Format B: Viva Engage API nested graph  {"data": {"group": {...}}}
         if isinstance(raw, list):
-            candidate_posts = raw          # already parsed — use directly
+            candidate_posts = raw          
             use_flat = True
         else:
             threads_edges = (
@@ -34,10 +31,8 @@ class DataParser:
         posts = []
         for item in candidate_posts:
             if use_flat:
-                # Flat format: item is already a post dict
                 post = item
             else:
-                # Viva graph format: item is an edge wrapper
                 thread_node = item.get("node")
                 if not thread_node:
                     continue
@@ -168,7 +163,7 @@ class DataParser:
         meaningful_keys = ["totalCount",
            "likeCount", "loveCount", "celebrateCount", "starStruckCount",
            "thinkingCount", "takingNotesCount", "laughCount", "thankCount",
-           "mindBlownCount" , "sadCount", "angryCount", "bullseyeCount", "praiseCount"
+           "mindBlownCount"
         ]
         
         extracted = {}

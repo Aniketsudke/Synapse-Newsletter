@@ -52,7 +52,7 @@ class RelevanceConfig:
 @dataclass
 class ExpertiseConfig:
     senior_score: float       = 80.0
-    practitioner_score: float = 60.0
+    junior_score: float       = 60.0
     default_score: float      = 40.0
 
 

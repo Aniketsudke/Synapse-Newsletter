@@ -63,7 +63,7 @@ class Orchestrator:
                 yield _sse("error", {
                     "step":    agent.stage,
                     "agent":   agent.name,
-                    "message": "Pipeline aborted due to earlier fatal error.",
+                    "message": "[Orchestrator]Pipeline aborted due to earlier fatal error.",
                 })
                 break
 

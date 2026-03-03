@@ -32,7 +32,7 @@ EXPERTISE_SENIOR_KEYWORDS = [
     "architect", "program manager", "product manager",
 ]
 
-EXPERTISE_PRACTITIONER_KEYWORDS = [
+EXPERTISE_JUNIOR_KEYWORDS = [
     "engineer", "developer", "scientist", "analyst", "consultant",
     "researcher", "specialist",
 ]

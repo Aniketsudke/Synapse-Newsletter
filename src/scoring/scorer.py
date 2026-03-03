@@ -177,7 +177,7 @@ class SignalScorer:
         if score >= 80:
             return "High Impact"
         if score >= 60:
-            return "⭐ Notable"
+            return "Notable"
         if score >= 40:
-            return "📌 Relevant"
+            return "Relevant"
         return "🔕 Below Threshold"

@@ -82,6 +82,26 @@ class LLMClient:
         return StubClient("stub", cfg)
 
     def complete(self, system_prompt: str, user_prompt: str) -> LLMResponse:
+        response = self._complete(system_prompt, user_prompt)
+        
+        try:
+            from src.utils.llm_logger import log_llm_call
+            log_llm_call(
+                provider=response.provider,
+                model=response.model,
+                system_prompt=system_prompt,
+                user_prompt=user_prompt,
+                response_text=response.text,
+                prompt_tokens=response.prompt_tokens,
+                output_tokens=response.output_tokens,
+                latency_ms=response.latency_ms
+            )
+        except Exception as e:
+            print(f"[LLMClient][WARN] Failed to log LLM response: {e}")
+            
+        return response
+
+    def _complete(self, system_prompt: str, user_prompt: str) -> LLMResponse:
         raise NotImplementedError
 
     def complete_json(self, system_prompt: str, user_prompt: str) -> dict[str, Any]:
@@ -114,7 +134,7 @@ class OpenAIClient(LLMClient):
         api_key = os.environ.get("OPENAI_API_KEY")
         if not api_key:
             raise EnvironmentError(
-                "OPENAI_API_KEY is not set. Add it to your .env file."
+                "[LLMClient][ERROR] OPENAI_API_KEY is not set. Add it to your .env file."
             )
         self._client = self._openai.OpenAI(
             api_key=api_key,
@@ -125,7 +145,7 @@ class OpenAIClient(LLMClient):
             or self._provider_cfg.get("model", "gpt-4o-mini")
         )
 
-    def complete(self, system_prompt: str, user_prompt: str) -> LLMResponse:
+    def _complete(self, system_prompt: str, user_prompt: str) -> LLMResponse:
         def _call():
             t0   = time.perf_counter()
             resp = self._client.chat.completions.create(
@@ -223,7 +243,7 @@ class StubClient(LLMClient):
         },
     }
 
-    def complete(self, system_prompt: str, user_prompt: str) -> LLMResponse:
+    def _complete(self, system_prompt: str, user_prompt: str) -> LLMResponse:
         sp_upper = system_prompt.upper()
         up       = user_prompt.upper()
 

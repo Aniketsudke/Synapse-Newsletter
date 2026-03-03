@@ -23,7 +23,7 @@ class IngestAgent(BaseAgent):
         if not self._data_path.is_file():
             raise AgentError(
                 self.name,
-                f"Data file not found: {self._data_path}",
+                f"[IngestAgent] Data file not found: {self._data_path}",
                 recoverable=False,
             )
 
@@ -36,13 +36,13 @@ class IngestAgent(BaseAgent):
         if not posts:
             raise AgentError(
                 self.name,
-                "No posts found for the given date filters.",
+                "[IngestAgent] No posts found for the given date filters.",
                 recoverable=False,
             )
 
         context.posts = posts
         return {
-            "_message":    f"Ingested {len(posts)} posts from {self._data_path.name}",
+            "_message":    f"[IngestAgent] Ingested {len(posts)} posts from {self._data_path.name}",
             "post_count":  len(posts),
             "data_file":   str(self._data_path),
             "date_filter": {"since": context.config.since, "until": context.config.until},

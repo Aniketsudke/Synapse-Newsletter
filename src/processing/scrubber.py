@@ -102,8 +102,6 @@ class ContentScrubber:
             was_modified=was_modified,
         )
 
-    # ── Pattern helpers ───────────────────────────────────────────────────────
-
     def _scrub_client_names(self, text: str) -> tuple[str, list[dict]]:
         log: list[dict] = []
         for name, label in self.client_map.items():

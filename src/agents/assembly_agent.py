@@ -22,14 +22,14 @@ class AssemblyAgent(BaseAgent):
     def _execute(self, context: AgentContext) -> dict[str, Any]:
         if not context.config.assemble:
             return {
-                "_message": "Assembly skipped (assemble=False in config).",
+                "_message": "[AssemblyAgent] Assembly skipped (assemble=False in config).",
                 "skipped":  True,
             }
 
         if not context.synthesized_posts:
             raise AgentError(
                 self.name,
-                "No synthesized_posts — SynthesisAgent must run first.",
+                "[AssemblyAgent] No synthesized_posts — SynthesisAgent must run first.",
             )
 
         issue_number = self._state_manager.next_issue_number()
@@ -67,7 +67,7 @@ class AssemblyAgent(BaseAgent):
 
         return {
             "_message":        (
-                f"Issue #{issue_number} assembled — "
+                f"[AssemblyAgent] Issue #{issue_number} assembled — "
                 f"{len([s for s in newsletter.sections if not s.is_empty])} active sections, "
                 f"{ql_count} quick link(s)"
             ),
