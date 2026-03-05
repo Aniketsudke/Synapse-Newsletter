@@ -20,11 +20,6 @@ CONFIG: dict[str, Any] = {
 
     "sections": {
 
-        "editors_pick": {
-            "label":     "Editor's Pick",
-            "max_posts": 1,
-            "source":    "top_score",
-        },
 
         "applied_ai": {
             "label":      "Applied AI",
@@ -60,8 +55,8 @@ CONFIG: dict[str, Any] = {
 
         "quick_links": {
             "label":     "Quick Links",
-            "min_posts": 5,   # MVP target: include at least 5 notable posts
-            "max_posts": 10,  # cap at 10 to keep email scannable
+            "min_posts": 5, 
+            "max_posts": 10,
             "source":    "remainder",
             "min_score": 30.0,
         },

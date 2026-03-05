@@ -120,44 +120,10 @@ class NewsletterHtmlTemplate:
         )
 
     def _section(self, section) -> str:
-        if section.key == "editors_pick":
-            return self._section_editors_pick(section)
         if section.key == "quick_links":
             return self._section_quick_links(section)
         return self._section_standard(section)
 
-    def _section_editors_pick(self, section) -> str:
-        """Full-width spotlight card for the top-scored post."""
-        post        = section.posts[0]
-        review_flag = self._review_flag_block(post) if post.human_review_required else ""
-        risk_label  = f'Risk: {post.risk_level.upper()}'
-        return f"""
-      <tr><td style="padding:0 40px 8px;">
-        <table width="100%" cellpadding="0" cellspacing="0">
-          <tr><td style="padding:24px 0 12px;">
-            <div style="font-size:11px;font-weight:700;letter-spacing:0.1em;
-                        color:{self.ACCENT};text-transform:uppercase;">{_esc(section.label)}</div>
-          </td></tr>
-          <tr><td style="background:linear-gradient(135deg,{self.ACCENT}14,{self.BG});
-                          border-left:5px solid {self.ACCENT};
-                          border-radius:0 10px 10px 0;padding:24px;">
-            <div style="font-size:20px;font-weight:800;color:{self.TEXT};
-                        line-height:1.3;margin-bottom:12px;">{_esc(post.headline)}</div>
-            <div style="font-size:14px;color:{self.TEXT};line-height:1.7;
-                        margin-bottom:16px;">{_esc(post.insight)}</div>
-            <div style="background:{self.ACCENT};border-radius:8px;
-                        padding:14px 18px;color:#fff;font-size:13px;line-height:1.6;">
-              <strong>Takeaway:</strong> {_esc(post.takeaway)}
-            </div>
-            {review_flag}
-            <div style="margin-top:12px;font-size:12px;color:{self.MUTED};">
-              {_esc(post.source_author)}
-              &nbsp;&middot;&nbsp; Score: {round(post.composite_score)}/100
-              &nbsp;&middot;&nbsp; {risk_label}
-            </div>
-          </td></tr>
-        </table>
-      </td></tr>"""
 
     def _section_standard(self, section) -> str:
         """Bordered cards for standard content sections."""

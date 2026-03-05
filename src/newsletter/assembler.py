@@ -52,10 +52,6 @@ class AssembledNewsletter:
     def get_section(self, key: str) -> NewsletterSection | None:
         return next((s for s in self.sections if s.key == key), None)
 
-    @property
-    def editors_pick(self) -> SynthesizedPost | None:
-        sec = self.get_section("editors_pick")
-        return sec.posts[0] if sec and sec.posts else None
 
 
 class NewsletterAssembler:
@@ -79,7 +75,6 @@ class NewsletterAssembler:
         placed: set[str] = set()
 
         sections: list[NewsletterSection] = [
-            self._route_top_score(ranked, placed, "editors_pick"),
             self._route_by_category(ranked, placed, "applied_ai"),
             self._route_by_category_with_fallback(ranked, placed, "experiments_builds"),
             self._route_by_category(ranked, placed, "tools_frameworks"),
@@ -103,22 +98,6 @@ class NewsletterAssembler:
         )
 
 
-    def _route_top_score(
-        self,
-        ranked:      list[SynthesizedPost],
-        placed:      set[str],
-        section_key: str,
-    ) -> NewsletterSection:
-        cfg   = self._sec_cfg.get(section_key, {})
-        limit = int(cfg.get("max_posts", 1))
-        posts = []
-        for p in ranked:
-            if p.post_id not in placed and p.category_key != "error":
-                posts.append(p)
-                placed.add(p.post_id)
-                if len(posts) >= limit:
-                    break
-        return NewsletterSection(key=section_key, label=cfg.get("label", section_key), posts=posts)
 
     def _route_by_category(
         self,
